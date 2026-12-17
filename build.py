@@ -17,3 +17,11 @@ print('words:',len(rows),cnt,'skipped bad lines:',bad)
 parts=[open(f,encoding='utf-8').read() for f in sorted(glob.glob(D+'/data/*.js'))]
 open(D+'/grammar.js','w',encoding='utf-8').write('\n'.join(parts)+'\nwindow.GRAMMAR=[...(window.GRAMMAR1||[]),...(window.GRAMMAR2||[])];\n')
 print('grammar files:',len(parts))
+
+# версия кэша service worker = хэш содержимого
+import hashlib
+h=hashlib.md5(b''.join(open(D+'/'+f,'rb').read() for f in ['index.html','words.js','grammar.js','manifest.json'])).hexdigest()[:10]
+sw=open(D+'/sw.js',encoding='utf-8').read()
+sw=re.sub(r"const V = '[^']*';", "const V = 'lexi-"+h+"';", sw)
+open(D+'/sw.js','w',encoding='utf-8').write(sw)
+print('sw cache:',h)

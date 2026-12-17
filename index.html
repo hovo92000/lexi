@@ -6,6 +6,10 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="theme-color" content="#0b0b16">
+<meta name="apple-mobile-web-app-title" content="Lexi">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <title>Lexi — мой английский</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Armenian:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -161,6 +165,11 @@ nav.tabs button.on{background:var(--card2);color:var(--text)}
 .lvlcard{display:flex;align-items:center;gap:16px;cursor:pointer}
 .lvlcard .big{width:62px;height:62px;border-radius:18px;background:var(--grad);display:grid;place-items:center;font-size:24px;font-weight:800;flex:none}
 @media(max-width:560px){#homeCards{grid-template-columns:1fr}}
+.mic{width:84px;height:84px;border-radius:50%;margin:24px auto 12px;display:grid;place-items:center;font-size:34px;background:linear-gradient(135deg,#f472b6,#7c5cff);box-shadow:0 12px 30px rgba(124,92,255,.4);transition:transform .15s}
+.mic:active{transform:scale(.94)}
+.mic.rec,.btn.rec{animation:pulse 1.1s ease-in-out infinite;background:linear-gradient(135deg,#f87171,#f472b6)}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(248,113,113,.6)}50%{box-shadow:0 0 0 18px rgba(248,113,113,0)}}
+.okc{color:var(--green)}.badc{color:var(--red)}
 .confetti{position:fixed;top:-10px;width:9px;height:14px;border-radius:2px;z-index:70;pointer-events:none;animation:fall linear forwards}
 @keyframes fall{to{transform:translateY(105vh) rotate(720deg);opacity:.7}}
 </style>
@@ -220,7 +229,7 @@ nav.tabs button.on{background:var(--card2);color:var(--text)}
   <section class="view" id="v-practice">
     <div class="row-between" style="margin-bottom:12px">
       <h1>Тренировка</h1>
-      <span class="muted" id="pCount"></span>
+      <div style="display:flex;gap:10px;align-items:center"><span class="muted" id="pCount"></span><button class="btn sm" onclick="startPractice('ear')" title="Тренировка на слух и речь">🎧 На слух</button></div>
     </div>
     <div class="progress" style="margin-bottom:14px"><i id="pProg"></i></div>
     <div id="pBox"></div>
@@ -467,7 +476,8 @@ function renderNew(){
       <div class="lvl">${lvlBadge(cur.lvl)}</div>
       <button class="icon-btn spk" onclick="speak(cur.w)">🔊</button>
       <div class="word">${esc(cur.w)}</div>
-      ${revealed?`${trBlock(cur,true)}<div class="ex">${hl(cur.ex,cur.w)} <button class="mini" style="display:inline-grid;vertical-align:middle" onclick="speak(cur.ex)">🔊</button></div>`
+      ${revealed?`${trBlock(cur,true)}<div class="ex">${hl(cur.ex,cur.w)} <button class="mini" style="display:inline-grid;vertical-align:middle" onclick="speak(cur.ex)">🔊</button></div>
+      <div style="margin-top:16px;display:flex;flex-direction:column;align-items:center;gap:8px"><button class="btn sm" id="newMic" onclick="micCheck(cur.w,'newMicOut',this)">🎤 Произнеси</button><div id="newMicOut" class="muted" style="font-weight:600;font-size:14px"></div></div>`
       :`<button class="btn reveal" onclick="reveal()">👀 Показать перевод <span class="kbd">пробел</span></button>`}
     </div>
     <div class="actions">
@@ -493,6 +503,7 @@ let P=null;
 function startPractice(force){
   let list=due(),mode='due';
   if(force==='mix'){list=shuffle(all()).slice(0,15);mode='mix'}
+  if(force==='ear'){list=shuffle(all()).slice(0,15);mode='ear'}
   P={mode,queue:shuffle(list).slice(0,20).map(w=>w.k),i:0,ok:0,total:0,again:{},state:null};
   renderPractice();
 }
@@ -511,7 +522,8 @@ function renderPractice(){
       <p>Слова появятся здесь, когда придёт время их повторить (через 1, 3, 7, 14 и 30 дней).</p>
       <div class="grid" style="max-width:320px;margin:0 auto">
       <button class="btn primary" onclick="go('new')">✨ Взять новые слова</button>
-      ${lc>=4?`<button class="btn" onclick="startPractice('mix')">🎲 Проверить себя по всем словам</button>`:''}</div></div>`;
+      ${lc>=4?`<button class="btn" onclick="startPractice('mix')">🎲 Проверить себя по всем словам</button>`:''}
+      ${lc?`<button class="btn" onclick="startPractice('ear')">🎧 Тренировка на слух и речь</button>`:''}</div></div>`;
     document.getElementById('pCount').textContent='';document.getElementById('pProg').style.width='0%';return;
   }
   if(P.i>=P.queue.length){
@@ -521,14 +533,16 @@ function renderPractice(){
       <p style="font-size:18px">Правильно <b style="color:var(--green)">${P.ok}</b> из ${P.total} — ${pct}%</p>
       <div class="grid" style="max-width:320px;margin:16px auto 0">
       ${due().length?`<button class="btn primary" onclick="startPractice()">Ещё ${due().length} к повторению</button>`:''}
-      <button class="btn" onclick="go('home')">На главную</button></div></div>`;
+      <button class="btn" onclick="startPractice('ear')">🎧 На слух и речь</button>
+      <button class="btn ghost" onclick="go('home')">На главную</button></div></div>`;
     document.getElementById('pProg').style.width='100%';return;
   }
   const w=S.words[P.queue[P.i]];
   document.getElementById('pCount').textContent=`${P.i+1} / ${P.queue.length}`;
   document.getElementById('pProg').style.width=(P.i/P.queue.length*100)+'%';
   const b=Math.min(w.box,6);
-  const type=b===0?'en2ru':b===1?'ru2en':b===2?rnd(['en2ru','type']):rnd(['type','ru2en','type']);
+  const type=P.mode==='ear'?(SR&&Math.random()<.45?'speak':'listen')
+    :b===0?'en2ru':b===1?rnd(['ru2en','ru2en','listen']):b===2?rnd(['en2ru','type','listen']):rnd(['type','ru2en','listen',...(SR?['speak']:['type'])]);
   P.state={type,w,done:false};
   if(type==='en2ru'||type==='ru2en'){
     const field=type==='en2ru'?'t':'w';const opts=makeOpts(w,field);P.state.opts=opts;
@@ -540,17 +554,32 @@ function renderPractice(){
       <div class="opts">${opts.map((o,i)=>`<button class="opt" data-i="${i}" onclick="choose(${i})"><span class="muted" style="margin-right:10px">${i+1}</span>${type==='en2ru'?optLabel(o):esc(o)}</button>`).join('')}</div>
       <div id="after"></div></div>`;
     if(type==='en2ru')setTimeout(()=>speak(w.w),150);
-  }else{
+  }else if(type==='speak'){
+    P.state.tries=0;
     box.innerHTML=`<div class="card fc">
       <div class="lvl">${lvlBadge(w.lvl)}</div>
-      <div class="qtype">Напиши по-английски</div>
-      <div class="word" style="margin-top:10px;font-size:clamp(24px,5.5vw,34px)">${trBlock(w)}</div>
+      <button class="icon-btn spk" onclick="speak(P.state.w.w)">🔊</button>
+      <div class="qtype">🎤 Произнеси вслух</div>
+      <div class="word" style="margin-top:10px">${esc(w.w)}</div>
+      <div style="margin-top:8px">${trBlock(w)}</div>
+      <button class="mic" id="micBtn" onclick="speakEx()">🎤</button>
+      <div id="micOut" class="muted" style="min-height:24px;font-weight:600">Нажми на микрофон и скажи слово</div>
+      <div id="after" style="width:100%"></div></div>`;
+  }else{
+    const ls=type==='listen';
+    box.innerHTML=`<div class="card fc">
+      <div class="lvl">${lvlBadge(w.lvl)}</div>
+      <div class="qtype">${ls?'🎧 Послушай и напиши':'Напиши по-английски'}</div>
+      ${ls?`<div style="display:flex;gap:12px;margin-top:16px"><button class="mic" style="margin:0;background:var(--grad)" onclick="speak(P.state.w.w)">🔊</button>
+        <button class="mic" style="margin:0;width:64px;height:64px;font-size:24px;align-self:center;background:var(--card2)" title="Медленно" onclick="speakSlow(P.state.w.w)">🐢</button></div>`
+      :`<div class="word" style="margin-top:10px;font-size:clamp(24px,5.5vw,34px)">${trBlock(w)}</div>`}
       <div style="width:100%;margin-top:22px"><input class="inp" id="typeIn" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" placeholder="${'_ '.repeat(Math.min(w.w.length,14)).trim()}" onkeydown="if(event.key==='Enter'){event.preventDefault();event.stopPropagation();P.state.done?next():checkType()}"></div>
       <div class="grid g2" style="width:100%;margin-top:12px" id="typeBtns">
         <button class="btn" onclick="hint()">💡 Подсказка</button>
         <button class="btn primary" onclick="checkType()">Проверить</button></div>
       <div id="after"></div></div>`;
     setTimeout(()=>document.getElementById('typeIn')?.focus(),60);
+    if(ls)setTimeout(()=>speak(w.w),250);
   }
 }
 function hint(){const i=document.getElementById('typeIn');const w=P.state.w.w;P.state.hinted=(P.state.hinted||0)+1;i.value=w.slice(0,P.state.hinted);i.focus()}
@@ -571,7 +600,7 @@ function grade(ok){
   const s=P.state,w=s.w;s.done=true;P.total++;
   if(ok){
     P.ok++;w.ok++;
-    if(w.st==='learn'&&!P.again[w.k]){w.box++;if(w.box>=6){w.st='known';toast('🌟 Слово выучено: '+w.w)}else w.due=Date.now()+INT[w.box]*DAY-36e5}
+    if(w.st==='learn'&&!P.again[w.k]&&w.due<=Date.now()){w.box++;if(w.box>=6){w.st='known';toast('🌟 Слово выучено: '+w.w)}else w.due=Date.now()+INT[w.box]*DAY-36e5}
   }else{
     w.bad++;
     if(w.st==='known')toast('Вернули в «Учу» — повторим');
@@ -688,6 +717,38 @@ document.addEventListener('keydown',e=>{
     else if(P.state.done&&e.key==='Enter')next();
   }
 });
+/* ================= SPEECH RECOGNITION ================= */
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+function speakSlow(t){const r=S.rate;S.rate=.55;speak(t);S.rate=r}
+const normS=s=>String(s).toLowerCase().replace(/[’]/g,"'").replace(/[^a-z' -]/g,' ').replace(/-/g,' ').replace(/\s+/g,' ').trim();
+function saidOk(alts,target){const t=normS(target);return alts.some(a=>{const n=normS(a);return n===t||(' '+n+' ').includes(' '+t+' ')})}
+let recNow=null;
+function micCheck(target,outId,btn,cb){
+  const out=document.getElementById(outId);
+  if(!SR){out.innerHTML='Этот браузер не умеет распознавать речь — открой в Chrome или Safari';return}
+  if(recNow){try{recNow.abort()}catch(e){}recNow=null}
+  if('speechSynthesis' in window)speechSynthesis.cancel();
+  const r=new SR();recNow=r;r.lang='en-US';r.interimResults=false;r.maxAlternatives=5;
+  let got=false;btn.classList.add('rec');out.innerHTML='Говори… 🎙️';
+  r.onresult=e=>{got=true;const alts=[...e.results[0]].map(a=>a.transcript);const ok=saidOk(alts,target);
+    out.innerHTML=ok?`<span class="okc">✓ Отлично! Я услышал «${esc(alts.find(a=>saidOk([a],target))||alts[0])}»</span>`
+      :`<span class="badc">Я услышал «${esc(alts[0])}» — попробуй ещё 🔁</span>`;
+    cb&&cb(ok)};
+  r.onerror=e=>{got=true;out.innerHTML=e.error==='not-allowed'||e.error==='service-not-allowed'?'Разреши доступ к микрофону в настройках браузера':e.error==='no-speech'?'Ничего не услышал — нажми и говори громче':'Не получилось распознать — попробуй ещё';cb&&cb(null)};
+  r.onend=()=>{btn.classList.remove('rec');recNow=null;if(!got){out.innerHTML='Ничего не услышал — попробуй ещё'}};
+  try{r.start()}catch(e){btn.classList.remove('rec')}
+}
+function speakEx(){
+  const s=P.state;if(s.done)return;
+  micCheck(s.w.w,'micOut',document.getElementById('micBtn'),ok=>{
+    if(ok){setTimeout(()=>{if(!s.done)grade(true)},500);return}
+    if(ok===false)s.tries++;
+    if(s.tries>=2&&!document.getElementById('skipSpk')){
+      document.getElementById('after').innerHTML=`<button class="btn ghost w100" id="skipSpk" style="margin-top:8px" onclick="next()">Пропустить без штрафа →</button>`;
+    }
+  });
+}
+
 /* ================= GRAMMAR ================= */
 const LVNAME={A1:'Начальный',A2:'Элементарный',B1:'Средний',B2:'Выше среднего',C1:'Продвинутый'};
 const GR=()=>window.GRAMMAR||[];
@@ -860,6 +921,7 @@ function finishTest(){
 }
 
 renderHome();
+if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});
 </script>
 </body>
 </html>
