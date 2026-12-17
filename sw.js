@@ -1,6 +1,6 @@
 // Lexi service worker: свежая версия из сети, без интернета — из кэша.
-const V = 'lexi-95a4643522';
-const CORE = ['./', './index.html', './words.js', './grammar.js', './manifest.json', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
+const V = 'lexi-ea9896ea3e';
+const CORE = ['./', './index.html', './words.js', './grammar.js', './manifest.json', './firebase-config.js', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(V).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
@@ -14,8 +14,8 @@ self.addEventListener('fetch', e => {
   const req = e.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
-  // шрифты Google: сначала кэш
-  if (/fonts\.(googleapis|gstatic)\.com$/.test(url.hostname)) {
+  // шрифты Google и SDK Firebase (версия в адресе): сначала кэш
+  if (/fonts\.(googleapis|gstatic)\.com$/.test(url.hostname) || (url.hostname === 'www.gstatic.com' && url.pathname.startsWith('/firebasejs/'))) {
     e.respondWith(caches.match(req).then(hit => hit || fetch(req).then(res => {
       const copy = res.clone(); caches.open(V).then(c => c.put(req, copy)); return res;
     })));
