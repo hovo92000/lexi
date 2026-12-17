@@ -1,0 +1,314 @@
+borrow|одалживать, брать взаймы|պարտք վերցնել|Can I borrow your pen?|A2
+journey|поездка, путешествие|ճանապարհորդություն|The journey took three hours.|A2
+weather|погода|եղանակ|The weather is lovely today.|A2
+neighbour|сосед|հարևան|Our neighbour has a big dog.|A2
+quiet|тихий|հանգիստ, լուռ|The library is very quiet.|A2
+hungry|голодный|քաղցած|I'm hungry, let's eat.|A2
+cheap|дешёвый|էժան|This shirt was really cheap.|A2
+expensive|дорогой|թանկ|That restaurant is too expensive.|A2
+crowded|переполненный, людный|մարդաշատ|The bus was crowded this morning.|A2
+invite|приглашать|հրավիրել|They invited us to dinner.|A2
+explain|объяснять|բացատրել|Can you explain this rule again?|A2
+improve|улучшать|բարելավել|I want to improve my English.|A2
+remember|помнить|հիշել|I remember his face.|A2
+forget|забывать|մոռանալ|Don't forget your keys.|A2
+decide|решать|որոշել|We decided to stay at home.|A2
+choose|выбирать|ընտրել|Choose any colour you like.|A2
+arrive|прибывать|ժամանել, հասնել|The train arrives at six.|A2
+leave|уходить, оставлять|հեռանալ, թողնել|Please leave the door open.|A2
+spend|тратить, проводить (время)|ծախսել, անցկացնել (ժամանակ)|I spend too much money on coffee.|A2
+save|сохранять, копить|խնայել, պահպանել|She saves money every month.|A2
+tired|уставший|հոգնած|I'm too tired to go out.|A2
+busy|занятой|զբաղված|He's busy at work today.|A2
+healthy|здоровый, полезный|առողջ, օգտակար|Vegetables are healthy.|A2
+bored|скучающий|ձանձրացած|The kids are bored.|A2
+afraid|боящийся|վախեցած|She's afraid of spiders.|A2
+ready|готовый|պատրաստ|Are you ready to go?|A2
+early|рано, ранний|վաղ, շուտ|I get up early.|A2
+late|поздно, опоздавший|ուշ, ուշացած|Sorry I'm late.|A2
+often|часто|հաճախ|I often walk to work.|A2
+always|всегда|միշտ|She always smiles.|A2
+sometimes|иногда|երբեմն|Sometimes I cook dinner.|A2
+almost|почти|գրեթե|It's almost midnight.|A2
+enough|достаточно|բավական|We have enough chairs.|A2
+together|вместе|միասին|Let's do it together.|A2
+another|другой, ещё один|ևս մեկ, այլ|Can I have another cup?|A2
+answer|ответ; отвечать|պատասխան; պատասխանել|I don't know the answer.|A2
+question|вопрос|հարց|Can I ask a question?|A2
+mistake|ошибка|սխալ|Everyone makes mistakes.|A2
+reason|причина|պատճառ|There's no reason to worry.|A2
+building|здание|շենք|That building is very old.|A2
+village|деревня|գյուղ|She grew up in a small village.|A2
+holiday|отпуск, праздник|արձակուրդ, տոն|We're going on holiday in May.|A2
+ticket|билет|տոմս|I bought two tickets.|A2
+luggage|багаж|ուղեբեռ|My luggage is too heavy.|A2
+dish|блюдо|ճաշատեսակ|This dish is delicious.|A2
+recipe|рецепт|բաղադրատոմս|Can you share the recipe?|A2
+shout|кричать|գոռալ|Don't shout at me.|A2
+whisper|шептать|շշնջալ|She whispered a secret.|A2
+carry|нести|տանել, կրել|Can you carry this bag?|A2
+try|пытаться, пробовать|փորձել|Try this cake.|A2
+hope|надеяться|հուսալ|I hope you feel better.|A2
+wonder|задаваться вопросом|մտածել, հետաքրքրվել|I wonder what time it is.|A2
+lazy|ленивый|ծույլ|Don't be lazy.|A2
+kind|добрый|բարի|She's very kind to everyone.|A2
+polite|вежливый|քաղաքավարի|Be polite to guests.|A2
+dangerous|опасный|վտանգավոր|This road is dangerous.|A2
+silly|глупый, нелепый|հիմար, անմիտ|That was a silly mistake.|A2
+wide|широкий|լայն|The river is very wide.|A2
+lend|давать взаймы|պարտք տալ|Can you lend me some money?|A2
+noisy|шумный|աղմկոտ|The street is very noisy.|A2
+achieve|достигать|հասնել (նպատակի)|She achieved her goal.|B1
+afford|позволить себе (по деньгам)|թույլ տալ իրեն (գնով)|I can't afford a new car.|B1
+appreciate|ценить, быть благодарным|գնահատել, երախտապարտ լինել|I really appreciate your help.|B1
+avoid|избегать|խուսափել|Try to avoid sugar.|B1
+behave|вести себя|իրեն պահել|The children behaved well.|B1
+complain|жаловаться|բողոքել|He always complains about work.|B1
+convince|убеждать|համոզել|She convinced me to come.|B1
+deserve|заслуживать|արժանի լինել|You deserve a break.|B1
+encourage|поощрять, поддерживать|խրախուսել|My parents encouraged me to study.|B1
+expect|ожидать|սպասել, ակնկալել|I didn't expect to see you here.|B1
+fail|провалить, потерпеть неудачу|ձախողվել|He failed the exam.|B1
+gain|получать, набирать|ձեռք բերել|I gained a lot of experience.|B1
+ignore|игнорировать|անտեսել|Just ignore him.|B1
+include|включать|ներառել|The price includes breakfast.|B1
+increase|увеличивать(ся)|ավելացնել, աճել|Prices increased last year.|B1
+manage|справляться; управлять|հաջողվել; կառավարել|I managed to finish on time.|B1
+mention|упоминать|նշել, հիշատակել|She mentioned your name.|B1
+offer|предлагать|առաջարկել|They offered me a job.|B1
+persuade|уговаривать|համոզել, հորդորել|He persuaded me to stay.|B1
+prefer|предпочитать|նախընտրել|I prefer tea to coffee.|B1
+prevent|предотвращать|կանխել|Exercise can prevent illness.|B1
+provide|обеспечивать, предоставлять|տրամադրել, ապահովել|The hotel provides towels.|B1
+realize|осознавать|գիտակցել|I realized I was wrong.|B1
+recognize|узнавать (знакомое)|ճանաչել|I didn't recognize you!|B1
+reduce|сокращать, уменьшать|նվազեցնել|We need to reduce costs.|B1
+refuse|отказываться|հրաժարվել|She refused to answer.|B1
+rely|полагаться|ապավինել, հույս դնել|You can rely on me.|B1
+require|требовать|պահանջել|This job requires patience.|B1
+solve|решать (проблему)|լուծել|We solved the problem quickly.|B1
+suggest|предлагать, советовать|առաջարկել, խորհուրդ տալ|I suggest we leave now.|B1
+support|поддерживать|աջակցել|My friends support me.|B1
+suppose|полагать|ենթադրել|I suppose you're right.|B1
+surround|окружать|շրջապատել|The house is surrounded by trees.|B1
+waste|тратить впустую|վատնել|Don't waste your time.|B1
+worth|стоящий (того)|արժե, արժանի|This film is worth watching.|B1
+advice|совет|խորհուրդ|Can you give me some advice?|B1
+attempt|попытка|փորձ (ջանք)|It was his first attempt.|B1
+benefit|польза, выгода|օգուտ|Sport has many benefits.|B1
+challenge|вызов, трудная задача|մարտահրավեր|Learning a language is a challenge.|B1
+choice|выбор|ընտրություն|You made the right choice.|B1
+condition|состояние, условие|վիճակ, պայման|The car is in good condition.|B1
+confidence|уверенность|վստահություն|She speaks with confidence.|B1
+decision|решение|որոշում|It was a hard decision.|B1
+effort|усилие|ջանք|Thanks for your effort.|B1
+environment|окружающая среда|շրջակա միջավայր|We must protect the environment.|B1
+experience|опыт|փորձ (փորձառություն)|Do you have any experience?|B1
+feature|особенность, функция|առանձնահատկություն|This phone has great features.|B1
+goal|цель|նպատակ|My goal is to speak fluently.|B1
+habit|привычка|սովորություն|Reading is a good habit.|B1
+knowledge|знание|գիտելիք|Knowledge is power.|B1
+opportunity|возможность|հնարավորություն|It's a great opportunity.|B1
+purpose|цель, назначение|նպատակ, նշանակություն|What's the purpose of your visit?|B1
+relationship|отношения|հարաբերություններ|They have a good relationship.|B1
+skill|навык|հմտություն|Communication is a key skill.|B1
+success|успех|հաջողություն|Hard work leads to success.|B1
+truth|правда|ճշմարտություն|Tell me the truth.|B1
+amazing|потрясающий|հիասքանչ, զարմանալի|The view was amazing.|B1
+annoying|раздражающий|նյարդայնացնող|That noise is so annoying.|B1
+available|доступный, свободный|հասանելի, ազատ|Are you available tomorrow?|B1
+aware|осведомлённый, знающий|տեղյակ|I'm aware of the problem.|B1
+certain|уверенный; определённый|վստահ; որոշակի|I'm certain he'll come.|B1
+common|распространённый|տարածված|It's a common mistake.|B1
+confused|сбитый с толку|շփոթված|I'm a bit confused.|B1
+curious|любопытный|հետաքրքրասեր|Cats are very curious.|B1
+disappointed|разочарованный|հիասթափված|I was disappointed with the result.|B1
+embarrassed|смущённый|ամաչած|I felt embarrassed.|B1
+familiar|знакомый|ծանոթ|This place looks familiar.|B1
+grateful|благодарный|երախտապարտ|I'm grateful for your help.|B1
+honest|честный|ազնիվ|Be honest with me.|B1
+independent|независимый|անկախ|She's very independent.|B1
+obvious|очевидный|ակնհայտ|The answer is obvious.|B1
+patient|терпеливый|համբերատար|Be patient, it takes time.|B1
+proud|гордый|հպարտ|I'm proud of you.|B1
+reliable|надёжный|հուսալի|He's a reliable worker.|B1
+responsible|ответственный|պատասխանատու|Who is responsible for this?|B1
+similar|похожий|նման|Our ideas are similar.|B1
+suitable|подходящий|հարմար, համապատասխան|This film isn't suitable for kids.|B1
+various|различный|տարբեր|There are various options.|B1
+anyway|в любом случае|համենայն դեպս|Anyway, let's move on.|B1
+actually|на самом деле|իրականում|Actually, I disagree.|B1
+eventually|в конце концов|ի վերջո|Eventually, he agreed.|B1
+probably|вероятно|հավանաբար|It will probably rain.|B1
+recently|недавно|վերջերս|I recently moved.|B1
+especially|особенно|հատկապես|I love fruit, especially apples.|B1
+instead|вместо этого|փոխարենը|Let's walk instead.|B1
+although|хотя|չնայած|Although it was late, we went out.|B1
+however|однако|սակայն|However, it's not that simple.|B1
+otherwise|иначе|հակառակ դեպքում|Hurry, otherwise we'll be late.|B1
+deadline|крайний срок|վերջնաժամկետ|The deadline is Friday.|B1
+schedule|расписание, график|ժամանակացույց|My schedule is very busy.|B1
+argue|спорить|վիճել|They often argue about money.|B1
+apologize|извиняться|ներողություն խնդրել|You should apologize to her.|B1
+celebrate|праздновать|տոնել|Let's celebrate your success!|B1
+compare|сравнивать|համեմատել|Don't compare yourself to others.|B1
+consider|рассматривать, обдумывать|դիտարկել, քննարկել|Consider all the options.|B1
+describe|описывать|նկարագրել|Describe your ideal day.|B1
+develop|развивать|զարգացնել|We need to develop new skills.|B1
+discover|обнаруживать|հայտնաբերել|They discovered a new planet.|B1
+earn|зарабатывать|վաստակել|How much do you earn?|B1
+hire|нанимать|աշխատանքի ընդունել|We hired a new designer.|B1
+imagine|представлять|պատկերացնել|Imagine a world without war.|B1
+notice|замечать|նկատել|Did you notice anything strange?|B1
+pretend|притворяться|ձևացնել|He pretended to be asleep.|B1
+protect|защищать|պաշտպանել|Sunscreen protects your skin.|B1
+regret|сожалеть|ափսոսալ, զղջալ|I don't regret anything.|B1
+remind|напоминать|հիշեցնել|Remind me to call mom.|B1
+share|делиться|կիսվել|Share your ideas with us.|B1
+struggle|с трудом справляться, бороться|դժվարանալ, պայքարել|I struggle with grammar.|B1
+tend|иметь склонность|հակված լինել|I tend to sleep late.|B1
+acknowledge|признавать|ընդունել, խոստովանել|He acknowledged his mistake.|B2
+adapt|адаптироваться|հարմարվել|Animals adapt to their environment.|B2
+anticipate|предвидеть, ожидать|կանխատեսել, ակնկալել|We anticipate some delays.|B2
+assume|предполагать|ենթադրել|I assume you know the answer.|B2
+attract|привлекать|գրավել|The festival attracts many tourists.|B2
+bother|беспокоить|անհանգստացնել|Sorry to bother you.|B2
+claim|утверждать|պնդել|He claims he saw a ghost.|B2
+commit|брать обязательство; совершать|պարտավորվել; կատարել|She committed to the project.|B2
+concern|беспокойство|մտահոգություն|There's no cause for concern.|B2
+contribute|вносить вклад|նպաստել, ներդրում ունենալ|Everyone contributed to the success.|B2
+cope|справляться|հաղթահարել, գլուխ հանել|How do you cope with stress?|B2
+deny|отрицать|ժխտել|He denied everything.|B2
+determine|определять|որոշել|Your attitude determines your success.|B2
+emphasize|подчёркивать|ընդգծել|She emphasized the importance of sleep.|B2
+ensure|гарантировать, обеспечивать|ապահովել, երաշխավորել|Please ensure the door is locked.|B2
+estimate|оценивать (примерно)|գնահատել (մոտավոր)|We estimate the cost at 500 dollars.|B2
+evaluate|оценивать|գնահատել|We need to evaluate the results.|B2
+exaggerate|преувеличивать|չափազանցնել|Don't exaggerate!|B2
+expand|расширять(ся)|ընդլայնվել|The company plans to expand.|B2
+hesitate|колебаться, сомневаться|վարանել|Don't hesitate to ask.|B2
+imply|подразумевать|ակնարկել|What are you implying?|B2
+insist|настаивать|պնդել|She insisted on paying.|B2
+justify|оправдывать|արդարացնել|Nothing can justify violence.|B2
+maintain|поддерживать, сохранять|պահպանել|It's hard to maintain motivation.|B2
+obtain|получать|ստանալ, ձեռք բերել|You need to obtain a visa.|B2
+overcome|преодолевать|հաղթահարել|She overcame her fear.|B2
+postpone|откладывать, переносить|հետաձգել|The meeting was postponed.|B2
+pursue|стремиться, добиваться|հետամուտ լինել, ձգտել|He pursued his dream.|B2
+reveal|раскрывать|բացահայտել|The study revealed surprising facts.|B2
+seek|искать, стремиться|փնտրել, ձգտել|They are seeking new solutions.|B2
+sustain|поддерживать, выдерживать|պահպանել, դիմանալ|We can't sustain this pace.|B2
+undertake|браться (за дело)|ձեռնարկել|He undertook a difficult task.|B2
+withdraw|снимать (деньги); отзывать|հանել (գումար); հետ կանչել|I need to withdraw some cash.|B2
+approach|подход|մոտեցում|We need a new approach.|B2
+assumption|предположение|ենթադրություն|That's a wrong assumption.|B2
+awareness|осведомлённость|իրազեկություն|We need to raise awareness.|B2
+consequence|последствие|հետևանք|Every action has consequences.|B2
+convenience|удобство|հարմարավետություն|I like the convenience of online shopping.|B2
+evidence|доказательство|ապացույց|There's no evidence of that.|B2
+insight|понимание, озарение|խորը ըմբռնում|The book gives great insight.|B2
+issue|вопрос, проблема|հարց, խնդիր|This is a serious issue.|B2
+outcome|результат, исход|արդյունք, ելք|We're happy with the outcome.|B2
+perspective|точка зрения|տեսանկյուն|Try to see it from my perspective.|B2
+priority|приоритет|առաջնահերթություն|Health is my top priority.|B2
+requirement|требование|պահանջ|What are the requirements?|B2
+strength|сильная сторона, сила|ուժեղ կողմ, ուժ|Patience is her strength.|B2
+weakness|слабость|թուլություն|Chocolate is my weakness.|B2
+threat|угроза|սպառնալիք|Climate change is a real threat.|B2
+trend|тенденция, тренд|միտում|It's a new trend.|B2
+attitude|отношение, настрой|վերաբերմունք|He has a positive attitude.|B2
+burden|бремя, обуза|բեռ|I don't want to be a burden.|B2
+accurate|точный|ճշգրիտ|The forecast was accurate.|B2
+adequate|достаточный, приемлемый|բավարար, համարժեք|The salary is adequate.|B2
+ambitious|амбициозный|հավակնոտ|She is very ambitious.|B2
+appropriate|уместный, подходящий|տեղին, պատշաճ|That's not an appropriate comment.|B2
+considerable|значительный|զգալի|It took considerable effort.|B2
+crucial|решающий, ключевой|վճռորոշ|This step is crucial.|B2
+efficient|эффективный (без лишних затрат)|արդյունավետ|This method is more efficient.|B2
+essential|необходимый, важнейший|անհրաժեշտ, էական|Water is essential for life.|B2
+exhausted|измотанный|ուժասպառ|I'm absolutely exhausted.|B2
+genuine|подлинный, искренний|իսկական, անկեղծ|She showed genuine interest.|B2
+inevitable|неизбежный|անխուսափելի|Change is inevitable.|B2
+reluctant|неохотный|դժկամ|He was reluctant to help.|B2
+relevant|относящийся к делу, актуальный|առնչվող, արդիական|That's not relevant.|B2
+significant|значительный, важный|նշանակալի|There's a significant difference.|B2
+straightforward|простой, понятный|պարզ, հստակ|The instructions are straightforward.|B2
+temporary|временный|ժամանակավոր|It's only a temporary solution.|B2
+thorough|тщательный|մանրակրկիտ|She did a thorough check.|B2
+tough|трудный, жёсткий|դժվար, կոշտ|It was a tough decision.|B2
+vague|расплывчатый|անորոշ, մշուշոտ|His answer was vague.|B2
+willing|готовый (охотно)|պատրաստակամ|Are you willing to help?|B2
+apparently|по-видимому|ըստ երևույթին|Apparently, he's moving abroad.|B2
+barely|едва|հազիվ|I can barely hear you.|B2
+whereas|тогда как|մինչդեռ|I like tea, whereas she likes coffee.|B2
+nevertheless|тем не менее|այնուամենայնիվ|It was hard; nevertheless, we finished.|B2
+furthermore|более того|ավելին|Furthermore, it's cheaper.|B2
+merely|всего лишь|ընդամենը|It's merely a suggestion.|B2
+rather|довольно; скорее|բավականին; ավելի շուտ|It's rather cold today.|B2
+hardly|едва ли, почти не|հազիվ թե|I hardly know him.|B2
+figure out|разобраться, понять|պարզել, հասկանալ|I can't figure out this problem.|B2
+come up with|придумать|մտածել, հորինել|She came up with a great idea.|B2
+give up|сдаваться, бросать|հանձնվել|Never give up!|B2
+look forward to|с нетерпением ждать|անհամբեր սպասել|I look forward to meeting you.|B2
+put off|откладывать|հետաձգել|Don't put off your work.|B2
+run out of|закончиться (о запасах)|սպառվել, վերջանալ|We ran out of milk.|B2
+get along with|ладить с|լեզու գտնել|I get along with my colleagues.|B2
+turn down|отклонять, отказывать|մերժել|He turned down the offer.|B2
+carry on|продолжать|շարունակել|Carry on, please.|B2
+point out|указывать (на)|մատնանշել|She pointed out a mistake.|B2
+make sense|иметь смысл|իմաստ ունենալ|That makes sense.|B2
+alleviate|облегчать, смягчать|մեղմել, թեթևացնել|The medicine alleviates pain.|C1
+ambiguous|двусмысленный|երկիմաստ|The message was ambiguous.|C1
+articulate|чётко выражающий мысли|հստակ արտահայտվող|She's very articulate.|C1
+blatant|вопиющий, явный|բացահայտ, աչք ծակող|That's a blatant lie.|C1
+coherent|связный, последовательный|կապակցված, հետևողական|Give a coherent explanation.|C1
+compelling|убедительный|համոզիչ|He made a compelling argument.|C1
+comprehensive|всесторонний, исчерпывающий|համապարփակ|It's a comprehensive guide.|C1
+conspicuous|бросающийся в глаза|աչքի ընկնող|He felt conspicuous in his suit.|C1
+convey|передавать (смысл, чувство)|փոխանցել (իմաստ, զգացում)|Words can't convey my feelings.|C1
+cumbersome|громоздкий, неудобный|ծանրաշարժ, անհարմար|The process is cumbersome.|C1
+daunting|пугающий (своей сложностью)|վախեցնող (բարդությամբ)|The task seemed daunting.|C1
+deteriorate|ухудшаться|վատթարանալ|His health deteriorated.|C1
+diligent|усердный, старательный|ջանասեր|She's a diligent student.|C1
+dismiss|отмахиваться, отклонять|մերժել, անտեսել|He dismissed the idea.|C1
+elaborate|подробно объяснять|մանրամասնել|Could you elaborate on that?|C1
+eloquent|красноречивый|պերճախոս|It was an eloquent speech.|C1
+endeavour|стремление, начинание|ձեռնարկում, ջանք|Good luck in your new endeavour.|C1
+enhance|улучшать, усиливать|բարելավել, ուժեղացնել|This will enhance performance.|C1
+feasible|осуществимый|իրագործելի|Is the plan feasible?|C1
+fluctuate|колебаться (о ценах, уровне)|տատանվել|Prices fluctuate daily.|C1
+foster|способствовать, развивать|խթանել|We foster creativity.|C1
+hinder|мешать, препятствовать|խանգարել|Noise hinders concentration.|C1
+inherent|присущий, неотъемлемый|բնորոշ, ներհատուկ|Risk is inherent in business.|C1
+meticulous|скрупулёзный|բծախնդիր|He's meticulous about details.|C1
+mitigate|смягчать, снижать (риск)|մեղմել (ռիսկը)|We took steps to mitigate the risk.|C1
+notorious|печально известный|տխրահռչակ|The area is notorious for crime.|C1
+obsolete|устаревший|հնացած|This technology is obsolete.|C1
+outweigh|перевешивать|գերակշռել|The benefits outweigh the risks.|C1
+persistent|настойчивый, упорный|համառ|Persistent effort pays off.|C1
+plausible|правдоподобный|արժանահավատ|It's a plausible explanation.|C1
+pragmatic|прагматичный|պրագմատիկ|We need a pragmatic approach.|C1
+profound|глубокий|խորը|It had a profound effect on me.|C1
+prone|склонный (к чему-то плохому)|հակված|He's prone to errors when tired.|C1
+resilient|стойкий, жизнестойкий|դիմացկուն, ճկուն|Children are resilient.|C1
+scrutiny|тщательное изучение|մանրազնին ուսումնասիրություն|The plan is under scrutiny.|C1
+subtle|тонкий, едва уловимый|նուրբ, հազիվ նկատելի|There's a subtle difference.|C1
+tedious|утомительный, нудный|ձանձրալի, հոգնեցուցիչ|It's a tedious task.|C1
+thrive|процветать|բարգավաճել|Plants thrive in sunlight.|C1
+undermine|подрывать|խարխլել|Don't undermine my authority.|C1
+versatile|разносторонний, универсальный|բազմակողմանի|It's a versatile tool.|C1
+vulnerable|уязвимый|խոցելի|Old people are vulnerable to flu.|C1
+whim|прихоть, каприз|քմահաճույք|She bought it on a whim.|C1
+gist|суть|էություն|I got the gist of it.|C1
+leverage|использовать с выгодой|օգտագործել (առավելությունը)|Leverage your experience.|C1
+bottleneck|узкое место|նեղ տեղ|Testing is our bottleneck.|C1
+trade-off|компромисс (одно за счёт другого)|փոխզիջում|There's a trade-off between speed and quality.|C1
+streamline|упрощать, оптимизировать|պարզեցնել, օպտիմալացնել|We streamlined the process.|C1
+nuance|нюанс|նրբերանգ|He understands every nuance.|C1
+benchmark|эталон, ориентир|չափանիշ, ուղենիշ|It's a benchmark for quality.|C1
+counterintuitive|противоречащий интуиции|ինտուիցիային հակասող|The result is counterintuitive.|C1
+take for granted|принимать как должное|ընդունել որպես ինքնին հասկանալի|Don't take your health for granted.|C1
+on the fence|в нерешительности|տատանվող, դեռ չորոշած|I'm still on the fence about it.|C1
+cut corners|халтурить, экономить на качестве|անփութորեն անել, խնայել որակի հաշվին|Don't cut corners on safety.|C1
+the bottom line|суть, главное|էությունը, գլխավորը|The bottom line is we need more money.|C1
+overwhelming|подавляющий, ошеломляющий|ճնշող, ապշեցուցիչ|The response was overwhelming.|C1

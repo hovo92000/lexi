@@ -1,0 +1,659 @@
+be|быть, являться|լինել, հանդիսանալ|I want to be a doctor one day.|A1
+all|весь, все|ամբողջ, բոլոր|All my friends came to the party.|A1
+have|иметь, обладать|ունենալ|We have two cats at home.|A1
+new|новый|նոր|I bought a new phone yesterday.|A1
+more|больше, более|ավելի, ավելին|I need more time to finish this.|A1
+home|дом, домой|տուն, տանը|Let's go home, it's getting late.|A1
+can|мочь, уметь|կարողանալ, կարող լինել|Can you help me with this box?|A1
+page|страница|էջ|Open your books to page ten.|A1
+search|искать, поиск|փնտրել, որոնում|I searched everywhere for my keys.|A2
+free|свободный, бесплатный|ազատ, անվճար|The museum is free on Sundays.|A1
+one|один|մեկ|I have one brother and two sisters.|A1
+other|другой|այլ, ուրիշ|Do you have any other plans today?|A1
+information|информация, сведения|տեղեկություն, տեղեկատվություն|Where can I find more information?|A1
+time|время, раз|ժամանակ, անգամ|I don't have time today.|A1
+site|место, участок, сайт|վայր, տեղամաս, կայք|They are building a hotel on this site.|B1
+may|возможно, можно|միգուցե, կարելի է|It may rain later today.|A2
+news|новости, известие|լուր, նորություններ|Did you hear the news?|A1
+use|использовать, пользоваться|օգտագործել, օգտվել|Can I use your pen?|A1
+there|там, туда|այնտեղ|Put the box over there.|A1
+see|видеть, смотреть|տեսնել|I can see the sea from my window.|A1
+only|только, единственный|միայն, միակ|I only have five dollars.|A1
+when|когда|երբ|Call me when you arrive.|A1
+contact|контакт, связываться|կապ, կապվել|Please contact us by email.|A2
+here|здесь, сюда|այստեղ|Come here, please.|A1
+business|бизнес, дело, предприятие|բիզնես, գործ, ձեռնարկություն|She runs a small business in town.|A2
+web|паутина, интернет (сеть)|սարդոստայն, համացանց|A spider spun its web in the corner.|B1
+also|также, тоже|նաև, նույնպես|She speaks English and also French.|A1
+now|сейчас, теперь|հիմա, այժմ|I'm busy right now.|A1
+help|помогать, помощь|օգնել, օգնություն|Thanks for your help yesterday.|A1
+get|получать, доставать, становиться|ստանալ, ձեռք բերել, դառնալ|I got a letter from my aunt.|A1
+view|вид, мнение, просматривать|տեսարան, տեսակետ, դիտել|The room has a beautiful view of the sea.|A2
+online|онлайн, в интернете|առցանց|I buy most of my clothes online.|A2
+first|первый, сначала|առաջին, սկզբում|This is my first time in Paris.|A1
+how|как|ինչպես|How do you get to work?|A1
+service|обслуживание, услуга, служба|սպասարկում, ծառայություն|The service in this restaurant is excellent.|A2
+click|щёлкать, нажимать (мышью)|սեղմել, կտտացնել|Click the button to start.|A2
+like|нравиться, любить, как (похожий)|հավանել, դուր գալ, նման|I like this song a lot.|A1
+find|находить|գտնել|I can't find my glasses.|A1
+price|цена|գին|The price of bread went up.|A1
+date|дата, свидание|ամսաթիվ, ժամադրություն|What's the date today?|A1
+back|спина, назад, обратно|մեջք, ետ, հետ|I'll be back in five minutes.|A1
+top|верх, вершина, лучший|վերև, գագաթ, լավագույն|We climbed to the top of the hill.|A1
+people|люди|մարդիկ|Many people live in this city.|A1
+list|список|ցուցակ|I made a shopping list.|A1
+name|имя, название, называть|անուն, անվանում, անվանել|What's your name?|A1
+just|только что, просто, всего лишь|հենց նոր, պարզապես, ընդամենը|I just finished my homework.|A1
+state|государство, штат, состояние|պետություն, նահանգ, վիճակ|The house was in a bad state.|B1
+year|год|տարի|I visit my grandparents every year.|A1
+day|день|օր|Have a nice day!|A1
+email|электронная почта, письмо (по email)|էլեկտրոնային փոստ, նամակ|I'll send you an email tomorrow.|A1
+two|два|երկու|I have two brothers.|A1
+health|здоровье|առողջություն|Smoking is bad for your health.|A2
+world|мир, свет|աշխարհ|She wants to travel around the world.|A1
+next|следующий, затем|հաջորդ, հետո|Let's take the next bus.|A1
+work|работать, работа|աշխատել, աշխատանք|I work in a bank.|A1
+last|последний, прошлый, длиться|վերջին, անցյալ, տևել|I saw him last week.|A1
+most|больше всего, большинство|ամենաշատը, մեծ մասը|Most people like music.|A1
+product|продукт, изделие, товар|արտադրանք, ապրանք|This shop sells local products.|A2
+music|музыка|երաժշտություն|I listen to music every day.|A1
+buy|покупать|գնել|I want to buy a new bike.|A1
+data|данные|տվյալներ|We collected data from a hundred students.|B1
+make|делать, создавать, заставлять|պատրաստել, սարքել, ստիպել|She made a cake for my birthday.|A1
+should|следует, стоит|պետք է, արժե|You should see a doctor.|A1
+system|система|համակարգ|The school has a new computer system.|A2
+post|почта, публикация, отправлять|փոստ, գրառում, ուղարկել|I posted the letter this morning.|A2
+city|город|քաղաք|Paris is a beautiful city.|A1
+add|добавлять|ավելացնել|Add some salt to the soup.|A1
+policy|политика (курс), правила|քաղաքականություն, կանոնակարգ|The company has a strict no-smoking policy.|B1
+number|число, номер|թիվ, համար|What's your phone number?|A1
+please|пожалуйста, радовать|խնդրում եմ, ուրախացնել|Can I have some tea, please?|A1
+copyright|авторское право|հեղինակային իրավունք|The author owns the copyright to the book.|B2
+message|сообщение|հաղորդագրություն|I left a message on your phone.|A1
+good|хороший|լավ|This is a really good book.|A1
+software|программное обеспечение|ծրագրային ապահովում|You need to update the software.|A2
+then|тогда, потом|այն ժամանակ, հետո|First wash your hands, then eat.|A1
+well|хорошо, колодец|լավ, ջրհոր|She sings very well.|A1
+where|где, куда|որտեղ, ուր|Where do you live?|A1
+right|правый, правильный, право|աջ, ճիշտ, իրավունք|Turn right at the corner.|A1
+public|общественный, публичный, публика|հանրային, հասարակական, հանրություն|There is a public park near my house.|A2
+book|книга, бронировать|գիրք, ամրագրել|I booked a table for two.|A1
+high|высокий|բարձր|The mountain is very high.|A1
+school|школа|դպրոց|My son goes to school by bus.|A1
+link|ссылка, связь, связывать|հղում, կապ, կապել|Click on the link below.|B1
+review|отзыв, рецензия, пересматривать|կարծիք, գրախոսություն, վերանայել|I read a good review of the film.|B1
+order|заказ, порядок, заказывать|պատվեր, կարգ, պատվիրել|Are you ready to order?|A1
+very|очень|շատ|It's very cold today.|A1
+privacy|частная жизнь, конфиденциальность|անձնական կյանք, գաղտնիություն|Please respect my privacy.|B2
+item|предмет, пункт|իր, առարկա, կետ|There are ten items on the list.|A2
+company|компания, общество (людей)|ընկերություն, ընկերակցություն|He works for a big company.|A1
+read|читать|կարդալ|I read before bed every night.|A1
+group|группа|խումբ|We worked in small groups.|A1
+need|нуждаться, нужно, потребность|կարիք ունենալ, պետք լինել, կարիք|I need a new jacket.|A1
+many|много (исчисляемых)|շատ|Many students live on campus.|A1
+user|пользователь|օգտատեր|The app has millions of users.|B1
+say|говорить, сказать|ասել|What did you say?|A1
+do|делать|անել|What do you do on weekends?|A1
+set|набор, устанавливать, ставить|հավաքածու, սահմանել, դնել|She set the table for dinner.|A2
+general|общий, генерал|ընդհանուր, գեներալ|I have a general idea of the plan.|A2
+research|исследование, исследовать|հետազոտություն, ուսումնասիրել|She does research on climate change.|A2
+university|университет|համալսարան|My sister studies at university.|A1
+january|январь|հունվար|My birthday is in January.|A1
+mail|почта, отправлять по почте|փոստ, ուղարկել փոստով|Did we get any mail today?|A2
+full|полный|լի, լիքը, ամբողջական|The bus was full of people.|A1
+map|карта|քարտեզ|Let's look at the map.|A1
+program|программа|ծրագիր|This TV program is very popular.|A2
+life|жизнь|կյանք|She has a happy life.|A1
+know|знать|իմանալ|I don't know the answer.|A1
+game|игра|խաղ|Let's play a game.|A1
+way|путь, способ|ճանապարհ, միջոց, ձև|This is the best way to learn.|A1
+management|управление, руководство|կառավարում, ղեկավարություն|The hotel is under new management.|B1
+part|часть|մաս|This is the best part of the film.|A1
+great|великий, отличный|մեծ, հիանալի|We had a great time.|A1
+unite|объединять(ся)|միավորել, միանալ|The war united the whole nation.|B2
+hotel|гостиница, отель|հյուրանոց|We stayed at a hotel by the sea.|A1
+real|настоящий, реальный|իսկական, իրական|Is that a real diamond?|A2
+international|международный|միջազգային|She works for an international company.|A2
+center|центр|կենտրոն|The hotel is in the city center.|A1
+must|должен, обязан|պետք է, պարտավոր լինել|You must wear a seat belt.|A1
+store|магазин, хранить|խանութ, պահել, պահեստավորել|The store closes at nine.|A1
+travel|путешествовать, путешествие|ճանապարհորդել, ճանապարհորդություն|I love to travel by train.|A1
+comment|комментарий, замечание, комментировать|մեկնաբանություն, դիտողություն, մեկնաբանել|He made a funny comment.|B1
+development|развитие, разработка|զարգացում, մշակում|The development of the new drug took years.|B1
+report|доклад, отчёт, сообщать|զեկույց, հաշվետվություն, հաղորդել|I need to finish this report today.|A2
+member|член, участник|անդամ|He is a member of the chess club.|A2
+detail|подробность, деталь|մանրամասն, դետալ|Please send me the details.|A2
+line|линия, строка, очередь|գիծ, տող, հերթ|Draw a straight line.|A1
+term|срок, термин, семестр|ժամկետ, տերմին, կիսամյակ|What does this medical term mean?|B1
+send|отправлять, посылать|ուղարկել|I'll send you a photo.|A1
+type|тип, печатать (на клавиатуре)|տեսակ, տպել (ստեղնաշարով)|What type of music do you like?|A1
+because|потому что|որովհետև, քանի որ|I stayed home because I was sick.|A1
+local|местный|տեղական, տեղի|We buy vegetables from local farmers.|A2
+result|результат|արդյունք|The test results were good.|A2
+office|офис, кабинет|գրասենյակ|She works in an office downtown.|A1
+education|образование|կրթություն|Education is very important.|A2
+national|национальный, государственный|ազգային, պետական|Today is a national holiday.|A2
+car|машина, автомобиль|մեքենա|My car is in the garage.|A1
+design|дизайн, проектировать|դիզայն, նախագծել|He designs houses for a living.|A2
+take|брать, уносить, занимать (время)|վերցնել, տանել, տևել (ժամանակ)|Take an umbrella with you.|A1
+internet|интернет|համացանց, ինտերնետ|I found the recipe on the internet.|A1
+address|адрес, обращаться (к)|հասցե, դիմել|What's your home address?|A1
+community|сообщество, община|համայնք|Our community is very friendly.|B1
+within|в пределах, внутри|ներսում, սահմաններում|You'll get a reply within two days.|B1
+area|район, площадь, область|տարածք, շրջան, մակերես|This is a quiet area of the city.|A1
+want|хотеть|ուզել, ցանկանալ|I want a cup of tea.|A1
+phone|телефон, звонить|հեռախոս, զանգել|My phone is ringing.|A1
+ship|корабль, отправлять (груз)|նավ, առաքել|The ship sailed across the ocean.|A2
+reserve|бронировать, резервировать, запас|ամրագրել, պահուստավորել, պաշար|I reserved a table for four.|B1
+subject|предмет (школьный), тема|առարկա, թեմա|My favourite subject is history.|A1
+between|между|միջև|The shop is between the bank and the cafe.|A1
+forum|форум|ֆորում, քննարկման հարթակ|The forum is open to all students.|B2
+family|семья|ընտանիք|I have a big family.|A1
+long|длинный, долгий|երկար|She has long dark hair.|A1
+base|основа, база, основывать|հիմք, բազա, հիմնել|The film is based on a true story.|B1
+code|код, кодекс|կոդ, օրենսգիրք|Enter the code to open the door.|B1
+show|показывать, шоу|ցույց տալ, շոու|Can you show me the way?|A1
+even|даже, ровный|նույնիսկ, հարթ|Even my dad likes this song.|A2
+black|чёрный|սև|She wore a black dress.|A1
+check|проверять, чек|ստուգել, չեկ|Please check your answers.|A1
+special|особый, специальный|հատուկ|Today is a special day.|A1
+website|веб-сайт|կայք|Visit our website for more information.|A1
+index|указатель, индекс|ցուցիչ, ինդեքս|Look up the word in the index.|B2
+woman|женщина|կին|That woman is my teacher.|A1
+much|много (неисчисляемого), гораздо|շատ, շատ ավելի|I don't have much money.|A1
+sign|знак, подписывать|նշան, ստորագրել|Sign your name here.|A2
+file|файл, папка (с документами)|ֆայլ, թղթապանակ|Save the file before closing.|A2
+open|открывать, открытый|բացել, բաց|The shop opens at nine.|A1
+today|сегодня|այսօր|What are you doing today?|A1
+technology|технология, техника|տեխնոլոգիա|Technology changes very quickly.|A2
+south|юг, южный|հարավ, հարավային|Birds fly south in winter.|A1
+case|случай, дело, футляр|դեպք, գործ, պատյան|In that case, I'll stay home.|A2
+project|проект|նախագիծ|We're working on a school project.|A2
+same|тот же, одинаковый|նույն|We have the same shoes!|A1
+version|версия, вариант|տարբերակ|Download the latest version of the app.|B1
+section|раздел, отдел, секция|բաժին, հատված|Read section two for homework.|A2
+own|собственный, владеть|սեփական, տիրել, ունենալ|I want my own room.|A2
+sport|спорт|սպորտ|Football is my favourite sport.|A1
+house|дом|տուն|They live in a big house.|A1
+relate|связывать, относиться|կապել, առնչվել|I can relate to her problems.|B2
+security|безопасность, охрана|անվտանգություն, պահակախումբ|Airport security is very strict.|B1
+both|оба, и тот и другой|երկուսն էլ|Both my parents are teachers.|A1
+county|округ, графство|կոմսություն, շրջան|He is the best doctor in the county.|B2
+photo|фотография|լուսանկար|Can I take a photo of you?|A1
+power|сила, власть, электричество|ուժ, իշխանություն, հոսանք|The power went out last night.|A2
+while|пока, в то время как|մինչ, մինչդեռ|I read a book while she cooked.|A2
+care|забота, заботиться|հոգատարություն, հոգ տանել|She takes care of her little brother.|A2
+network|сеть|ցանց|The phone network is down.|B1
+computer|компьютер|համակարգիչ|I use my computer for work.|A1
+three|три|երեք|I have three cats.|A1
+total|общий, итог|ընդհանուր, ընդհանուր գումար|The total cost is fifty dollars.|A2
+place|место, класть|վայր, տեղ, դնել|This is a nice place to live.|A1
+end|конец, заканчивать(ся)|վերջ, ավարտել|We meet at the end of the week.|A1
+follow|следовать, идти за|հետևել|Follow me, please.|A2
+download|скачивать, загрузка|ներբեռնել, ներբեռնում|You can download the app for free.|A2
+without|без|առանց|I drink coffee without sugar.|A1
+access|доступ, получать доступ|մուտք, հասանելիություն|Students have free access to the library.|B1
+think|думать|մտածել|I think you're right.|A1
+north|север|հյուսիս|It's cold in the north of the country.|A1
+resource|ресурс, средство|պաշար, ռեսուրս, միջոց|Water is a precious resource.|B1
+current|текущий, нынешний, течение|ներկայիս, ընթացիկ, հոսանք|What is your current address?|B1
+big|большой|մեծ|They have a big dog.|A1
+media|СМИ, медиа|լրատվամիջոցներ, մեդիա|The media love this story.|B1
+law|закон, право|օրենք, իրավունք|It's against the law to drive drunk.|A2
+control|контроль, управлять|վերահսկողություն, կառավարել|The driver lost control of the car.|A2
+water|вода|ջուր|Can I have a glass of water?|A1
+history|история|պատմություն|I love reading about history.|A1
+picture|картина, фото|նկար, լուսանկար|She painted a picture of the sea.|A1
+size|размер|չափ|What size shoes do you wear?|A1
+art|искусство|արվեստ|She studies art in Paris.|A1
+personal|личный|անձնական|This is a personal question.|A2
+since|с (тех пор), так как|ի վեր, քանի որ|I've lived here since 2015.|A2
+guide|гид, путеводитель, направлять|զբոսավար, ուղեցույց, ուղղորդել|Our guide showed us the old town.|A2
+shop|магазин, делать покупки|խանութ, գնումներ անել|I'm going to the shop for milk.|A1
+directory|справочник, каталог|տեղեկատու, թղթապանակ (համակարգչում)|Look up the number in the phone directory.|B2
+board|доска, правление|տախտակ, խորհուրդ (կառավարման)|Write the answer on the board.|A2
+location|местоположение, место|գտնվելու վայր, տեղ|The hotel is in a great location.|B1
+change|менять, изменение, сдача|փոխել, փոփոխություն, մանր (փող)|Keep the change.|A1
+white|белый|սպիտակ|Snow is white.|A1
+text|текст, писать сообщение|տեքստ, հաղորդագրություն գրել|Read the text and answer the questions.|A1
+small|маленький|փոքր|They live in a small flat.|A1
+rating|рейтинг, оценка|վարկանիշ, գնահատական|The hotel has a high rating.|B2
+rate|ставка, темп, оценивать|դրույք, տեմպ, գնահատել|The unemployment rate is falling.|B1
+government|правительство|կառավարություն|The government raised taxes.|A2
+child|ребёнок|երեխա|The child is playing in the garden.|A1
+during|во время, в течение|ընթացքում|Don't talk during the film.|A2
+return|возвращаться, возвращать, возвращение|վերադառնալ, վերադարձնել, վերադարձ|I'll return the book tomorrow.|A2
+student|студент, ученик|ուսանող, աշակերտ|She is a medical student.|A1
+shopping|покупки, шопинг|գնումներ|I go shopping on Saturdays.|A1
+account|счёт, аккаунт, отчёт (рассказ)|հաշիվ, նկարագրություն|I opened a bank account.|B1
+level|уровень|մակարդակ|What level of English do you have?|A2
+digital|цифровой|թվային|I bought a digital camera.|B1
+profile|профиль, анкета|պրոֆիլ, կողքից տեսք|Update your profile picture.|B1
+previous|предыдущий|նախորդ|My previous job was in a bank.|B1
+form|форма, бланк, образовывать|ձև, ձևաթուղթ, ձևավորել|Please fill in this form.|A1
+event|событие, мероприятие|իրադարձություն, միջոցառում|The concert was the biggest event of the year.|A2
+love|любовь, любить|սեր, սիրել|I love my family.|A1
+old|старый|հին, ծեր|This is a very old church.|A1
+main|главный, основной|գլխավոր, հիմնական|This is the main street.|A1
+call|звонить, звать, звонок|զանգել, կանչել, զանգ|I'll call you tonight.|A1
+hour|час|ժամ|The film is two hours long.|A1
+image|изображение, образ|պատկեր, կերպար|The image on the screen is blurry.|A2
+department|отдел, кафедра|բաժին, ամբիոն|She works in the sales department.|A2
+title|название, заголовок, звание|վերնագիր, կոչում|What's the title of the book?|A2
+description|описание|նկարագրություն|Give a short description of your room.|A2
+insurance|страхование, страховка|ապահովագրություն|Do you have travel insurance?|B1
+why|почему, зачем|ինչու|Why are you late?|A1
+property|собственность, имущество, свойство|սեփականություն, գույք, հատկություն|This land is private property.|B1
+class|класс, урок, занятие|դասարան, դաս|I have a math class at nine.|A1
+still|всё ещё, неподвижный|դեռ, անշարժ|Are you still at work?|A1
+money|деньги|փող, դրամ|I don't have enough money.|A1
+quality|качество|որակ|The quality of this bag is great.|B1
+every|каждый|ամեն, յուրաքանչյուր|I go swimming every morning.|A1
+content|содержание, содержимое, довольный|բովանդակություն, գոհ|The content of the box was a surprise.|B1
+country|страна, сельская местность|երկիր, գյուղական վայր|What country are you from?|A1
+private|частный, личный|մասնավոր, անձնական|This is a private beach.|A2
+little|маленький, немного|փոքր, մի քիչ|I speak a little French.|A1
+visit|посещать, визит|այցելել, այց|We visited my grandmother on Sunday.|A1
+tool|инструмент|գործիք|You need the right tools for the job.|A2
+low|низкий|ցածր|The prices here are very low.|A1
+reply|отвечать, ответ|պատասխանել, պատասխան|She didn't reply to my message.|A2
+customer|клиент, покупатель|հաճախորդ, գնորդ|The customer is always right.|A2
+december|декабрь|դեկտեմբեր|Christmas is in December.|A1
+movie|фильм|ֆիլմ|Let's watch a movie tonight.|A1
+college|колледж|քոլեջ|My brother goes to college.|A2
+value|ценность, стоимость, ценить|արժեք, գնահատել|I value your opinion.|B1
+article|статья, артикль|հոդված|I read an interesting article about sleep.|A2
+man|мужчина, человек|տղամարդ, մարդ|A tall man opened the door.|A1
+card|карта, открытка|քարտ, բացիկ|I paid by card.|A1
+job|работа, задание|աշխատանք, գործ|She got a new job.|A1
+food|еда, пища|սնունդ, ուտելիք|The food here is delicious.|A1
+source|источник|աղբյուր|The sun is a source of energy.|B1
+author|автор|հեղինակ|Who is the author of this book?|A2
+different|разный, другой|տարբեր, այլ|We have different opinions.|A1
+press|пресса, нажимать|մամուլ, սեղմել|Press the red button.|A2
+learn|учить(ся), узнавать|սովորել, իմանալ|I'm learning to drive.|A1
+sale|продажа, распродажа|վաճառք, զեղչեր|This house is for sale.|A2
+around|вокруг, около|շուրջը, մոտավորապես|We walked around the lake.|A1
+print|печатать|տպել|Can you print this page for me?|A2
+course|курс, блюдо|դասընթաց, ուտեստ|I'm taking an English course.|A2
+process|процесс, обрабатывать|գործընթաց, մշակել|Learning a language is a slow process.|B1
+teen|подросток|դեռահաս|The film is popular with teens.|B1
+room|комната, место (пространство)|սենյակ, տեղ|There's no room for a piano.|A1
+stock|запас, акции|պաշար, բաժնետոմս|This item is out of stock.|B2
+training|обучение, тренировка|վերապատրաստում, մարզում|New staff get two weeks of training.|B1
+too|слишком, тоже|չափազանց, նույնպես|This coffee is too hot.|A1
+credit|кредит, заслуга|վարկ, արժանիք|I paid with a credit card.|B1
+point|точка, смысл, указывать|կետ, իմաստ, մատնացույց անել|That's a good point.|A2
+join|присоединяться, вступать|միանալ, անդամագրվել|Why don't you join us for dinner?|A2
+science|наука|գիտություն|She loves science and math.|A1
+category|категория|կատեգորիա, խումբ|Sort the words into categories.|B1
+advanced|продвинутый, передовой|առաջադեմ, բարձր մակարդակի|She is in the advanced class.|B1
+west|запад|արևմուտք|The sun sets in the west.|A1
+look|смотреть, выглядеть|նայել, տեսք ունենալ|You look happy today.|A1
+left|левый, налево|ձախ, դեպի ձախ|Turn left at the bank.|A1
+team|команда|թիմ|Our team won the game.|A1
+estate|имение, недвижимость (real estate)|կալվածք, անշարժ գույք|They bought a large estate in the country.|B2
+box|коробка, ящик|տուփ, արկղ|Put the books in that box.|A1
+select|выбирать|ընտրել|Select a file from the list.|B1
+window|окно|պատուհան|Open the window, it's hot.|A1
+thread|нить, ветка (обсуждения)|թել, քննարկման շղթա|I need a needle and thread.|B2
+week|неделя|շաբաթ|I'll see you next week.|A1
+note|записка, заметка, замечать|գրություն, նշում, նկատել|I left a note on the fridge.|A2
+live|жить, живой|ապրել, կենդանի|I live in a small town.|A1
+large|большой, крупный|մեծ, խոշոր|She lives in a large house.|A1
+gallery|галерея|պատկերասրահ|We visited an art gallery.|A2
+table|стол, таблица|սեղան, աղյուսակ|Put the plates on the table.|A1
+register|регистрироваться, журнал|գրանցվել, մատյան|You must register before the course starts.|B1
+june|июнь|հունիս|School ends in June.|A1
+october|октябрь|հոկտեմբեր|Leaves fall from the trees in October.|A1
+november|ноябрь|նոյեմբեր|The days get short in November.|A1
+market|рынок|շուկա|I buy fruit at the market.|A1
+library|библиотека|գրադարան|I borrowed this book from the library.|A1
+really|действительно, очень|իսկապես, իրոք|I really like your dress.|A1
+action|действие, поступок|գործողություն, արարք|We need to take action now.|B1
+start|начинать, начало|սկսել, սկիզբ|The lesson starts at nine.|A1
+series|серия, сериал|շարք, սերիալ|I'm watching a new TV series.|B1
+model|модель, образец|մոդել, նմուշ|He builds model planes.|A2
+air|воздух|օդ|I need some fresh air.|A1
+industry|промышленность, отрасль|արդյունաբերություն, ոլորտ|The car industry is growing.|B1
+plan|план, планировать|ծրագիր, պլան, պլանավորել|What are your plans for the weekend?|A1
+human|человек, человеческий|մարդ, մարդկային|Humans need water to live.|A2
+second|второй, секунда|երկրորդ, վայրկյան|Wait a second, please.|A1
+hot|горячий, жаркий, острый|տաք, շոգ, կծու|It's very hot today.|A1
+accessory|аксессуар, принадлежность|աքսեսուար, պարագա|She sells phone accessories.|B2
+cost|стоимость, стоить|արժեք, արժենալ|How much does it cost?|A2
+march|март, марш, маршировать|մարտ (ամիս), երթ, շարքով քայլել|The soldiers marched through the town.|A1
+september|сентябрь|սեպտեմբեր|School starts in September.|A1
+july|июль|հուլիս|July is the hottest month here.|A1
+go|идти, ехать|գնալ|Let's go to the park.|A1
+medical|медицинский|բժշկական|He needs medical help.|B1
+test|тест, проверять|թեստ, ստուգել|We have a math test tomorrow.|A1
+friend|друг, подруга|ընկեր, ընկերուհի|She is my best friend.|A1
+come|приходить, приезжать|գալ|Come to my party on Saturday.|A1
+server|сервер, официант|սերվեր, մատուցող|The server is down again.|B2
+study|учиться, изучать, исследование|սովորել, ուսումնասիրել, հետազոտություն|I study English every evening.|A1
+application|заявление, приложение, применение|դիմում, հավելված, կիրառություն|I sent my job application yesterday.|B1
+cart|тележка|սայլ, սայլակ|Put the milk in the shopping cart.|B2
+staff|персонал, сотрудники|անձնակազմ, աշխատակազմ|The hotel staff were very kind.|B1
+feedback|отзыв, обратная связь|կարծիք, հետադարձ կապ|Thanks for your feedback.|B2
+again|снова, опять|նորից, կրկին|Please say that again.|A1
+play|играть, пьеса|խաղալ, պիես|The kids are playing outside.|A1
+april|апрель|ապրիլ|It often rains in April.|A1
+never|никогда|երբեք|I never eat meat.|A1
+complete|полный, завершать|ամբողջական, ավարտել|Complete the form and sign it.|A2
+street|улица|փողոց|I live on this street.|A1
+topic|тема|թեմա|Choose a topic for your essay.|A2
+financial|финансовый|ֆինանսական|The company has financial problems.|B1
+thing|вещь, дело|բան, իր|I have many things to do.|A1
+against|против|դեմ, հակառակ|I'm against the plan.|A2
+standard|стандарт, норма, стандартный|ստանդարտ, չափանիշ|The food is of a high standard.|B1
+tax|налог|հարկ|We pay a lot of tax.|B1
+person|человек, личность|մարդ, անձ|She is a very kind person.|A1
+below|ниже, под|ներքևում, ցածր|Write your name below.|A2
+mobile|мобильный, подвижный|բջջային, շարժական|My mobile phone is dead.|A2
+less|меньше|ավելի քիչ, պակաս|I spend less money now.|A2
+blog|блог|բլոգ|She writes a travel blog.|A2
+party|вечеринка, партия|երեկույթ, կուսակցություն|We're having a party on Friday.|A1
+payment|оплата, платёж|վճարում|Payment is due by Monday.|B1
+equipment|оборудование, снаряжение|սարքավորում, հանդերձանք|We need new sports equipment.|A2
+let|позволять, разрешать|թույլ տալ|Let me help you.|A1
+legal|законный, юридический|օրինական, իրավական|Is it legal to park here?|B1
+above|над, выше|վերևում, վեր|There's a light above the door.|A1
+recent|недавний|վերջին, նորագույն|Here are some recent photos.|B1
+park|парк, парковать(ся)|այգի, կայանել|We walked in the park.|A1
+side|сторона, бок|կողմ, կող|Walk on the left side of the road.|A2
+act|действовать, поступок, акт|գործել, արարք, ակտ|We must act quickly.|B1
+problem|проблема, задача|խնդիր|No problem, I can help.|A1
+red|красный|կարմիր|She has a red car.|A1
+give|давать, дарить|տալ, նվիրել|Give me your hand.|A1
+memory|память, воспоминание|հիշողություն|I have a bad memory for names.|B1
+performance|выступление, исполнение, производительность|ելույթ, կատարում, արդյունավետություն|Her performance was amazing.|B1
+social|социальный, общественный|սոցիալական, հասարակական|Humans are social animals.|A2
+august|август|օգոստոս|We go to the sea in August.|A1
+quote|цитата, цитировать|մեջբերում, մեջբերել|She quoted a line from her favourite poem.|B1
+language|язык|լեզու|English is a global language.|A1
+story|рассказ, история|պատմություն, պատմվածք|Tell me a story.|A1
+sell|продавать|վաճառել|They sell fresh bread.|A1
+option|вариант, выбор|տարբերակ, ընտրություն|You have two options.|B1
+create|создавать|ստեղծել|She created a new website.|A2
+key|ключ, ключевой|բանալի, առանցքային|I lost my car keys.|A1
+body|тело|մարմին|Exercise is good for your body.|A1
+young|молодой|երիտասարդ|My parents are still young.|A1
+important|важный|կարևոր|This is a very important meeting.|A1
+field|поле, область (сфера)|դաշտ, ոլորտ|Cows are eating grass in the field.|A2
+few|мало, несколько (a few)|քիչ, մի քանի|I have a few questions.|A2
+east|восток|արևելք|The sun rises in the east.|A1
+paper|бумага, газета|թուղթ, թերթ|I need a pen and paper.|A1
+single|единственный, холостой|միակ, ամուրի|Is she married or single?|A2
+age|возраст, эпоха|տարիք, դարաշրջան|At what age did you start school?|A1
+activity|деятельность, занятие|գործունեություն, զբաղմունք|Swimming is my favourite activity.|A1
+club|клуб|ակումբ|I joined a tennis club.|A1
+example|пример|օրինակ|Can you give me an example?|A1
+girl|девочка, девушка|աղջիկ|The girl is reading a book.|A1
+additional|дополнительный|լրացուցիչ|There is no additional cost.|B2
+password|пароль|գաղտնաբառ|Don't share your password.|A2
+something|что-то, что-нибудь|ինչ-որ բան|I want something to drink.|A1
+road|дорога|ճանապարհ|Be careful on the road.|A1
+gift|подарок, дар|նվեր, շնորհ|This is a gift for you.|A1
+night|ночь|գիշեր|I sleep eight hours a night.|A1
+hard|твёрдый, трудный, усердно|կոշտ, դժվար, ջանասիրաբար|The exam was very hard.|A1
+pay|платить, зарплата|վճարել, աշխատավարձ|I'll pay for dinner.|A1
+four|четыре|չորս|A table has four legs.|A1
+status|статус, положение|կարգավիճակ|What's your marital status?|B2
+browse|просматривать, листать|թերթել, դիտել|I like to browse in bookshops.|B2
+range|диапазон, ассортимент|շրջանակ, տեսականի|The shop has a wide range of shoes.|B1
+seller|продавец|վաճառող|The seller gave us a discount.|B1
+court|суд, корт|դատարան, կորտ (խաղադաշտ)|He had to go to court.|B1
+february|февраль|փետրվար|February is the shortest month.|A1
+audio|аудио, звуковой|աուդիո, ձայնային|The audio quality is poor.|B2
+light|свет, лёгкий, светлый|լույս, թեթև, բաց (գույն)|Turn on the light, please.|A1
+write|писать|գրել|I write in my diary every night.|A1
+war|война|պատերազմ|The war lasted four years.|A2
+blue|синий, голубой|կապույտ, երկնագույն|The sky is blue.|A1
+easy|лёгкий, простой|հեշտ|This test is easy.|A1
+release|выпускать, освобождать, выпуск|թողարկել, ազատել, թողարկում|The band will release a new album.|B1
+analysis|анализ|վերլուծություն|The analysis showed some errors.|B2
+request|просьба, запрос, просить|խնդրանք, հարցում, խնդրել|I have a small request.|B1
+possible|возможный|հնարավոր|Is it possible to change my seat?|A2
+professional|профессиональный, профессионал|մասնագիտական, պրոֆեսիոնալ|She is a professional photographer.|B1
+yet|ещё (не), уже (в вопросе), однако|դեռ, արդեն, սակայն|I haven't eaten yet.|A2
+month|месяц|ամիս|I visit them once a month.|A1
+major|главный, крупный, профильный предмет (в вузе)|հիմնական, խոշոր, մասնագիտություն|There was a major accident on the road.|B1
+star|звезда|աստղ|I can see many stars tonight.|A1
+future|будущее|ապագա|What are your plans for the future?|A2
+space|пространство, космос, место|տարածություն, տիեզերք, տեղ|There is not enough space in my bag.|A2
+committee|комитет|հանձնաժողով, կոմիտե|The committee meets every Monday.|B2
+hand|рука (кисть), передавать|ձեռք, փոխանցել|Raise your hand if you know.|A1
+sun|солнце|արև|The sun is shining.|A1
+meeting|встреча, собрание|հանդիպում, ժողով|I have a meeting at ten.|A2
+become|становиться|դառնալ|She became a doctor.|A2
+interest|интерес, проценты|հետաքրքրություն, տոկոս|I have an interest in art.|A2
+keep|хранить, держать, продолжать|պահել, շարունակել|Keep your money in a safe place.|A2
+enter|входить, вводить|մտնել, մուտքագրել|Please knock before you enter.|A2
+garden|сад|այգի, պարտեզ|My grandma grows tomatoes in her garden.|A1
+million|миллион|միլիոն|The city has two million people.|A1
+reference|ссылка, упоминание, рекомендация|հղում, հիշատակում, երաշխավորագիր|She wrote me a reference for the job.|B2
+baby|младенец, малыш|նորածին, մանուկ, փոքրիկ|The baby is sleeping.|A1
+energy|энергия|էներգիա|I have no energy today.|A2
+run|бегать, управлять (делом)|վազել, ղեկավարել|I run every morning.|A1
+delivery|доставка|առաքում|The delivery took three days.|B1
+net|сетка, сеть, чистый (о доходе)|ցանց, զուտ|The fish got caught in the net.|B1
+popular|популярный|հանրաճանաչ, սիրված|This song is very popular.|A1
+film|фильм, плёнка|ֆիլմ, ժապավեն|We watched a funny film.|A1
+put|класть, ставить|դնել|Put your bag on the chair.|A1
+journal|научный журнал, дневник|գիտական ամսագիր, օրագիր|She keeps a journal of her travels.|B2
+welcome|добро пожаловать, приветствовать|բարի գալուստ, ողջունել|Welcome to our home!|A1
+central|центральный|կենտրոնական|The hotel is in a central location.|B1
+president|президент|նախագահ|The president gave a speech.|A2
+original|оригинальный, первоначальный|բնօրինակ, սկզբնական|This is the original painting.|B1
+head|голова, глава, направляться|գլուխ, ղեկավար, ուղղվել|My head hurts.|A1
+radio|радио|ռադիո|I listen to the radio in the car.|A1
+until|до, пока не|մինչև|Wait here until I come back.|A2
+cell|клетка, камера|բջիջ, խուց|The body is made of cells.|B1
+color|цвет|գույն|What's your favourite color?|A1
+self|сам, собственное я|ինքը, սեփական անձ|She was her old self again.|B2
+council|совет (орган)|խորհուրդ|The city council approved the plan.|B1
+away|прочь, далеко|հեռու|The beach is ten minutes away.|A2
+track|дорожка, трек, отслеживать|արահետ, երգ (թրեք), հետևել|We can track your order online.|B1
+discussion|обсуждение, дискуссия|քննարկում|We had a long discussion about money.|A2
+archive|архив|արխիվ|The old letters are kept in the archive.|B2
+once|однажды, один раз, как только|մի անգամ, երբ որ|I go to the gym once a week.|A2
+entertainment|развлечение|զվարճանք, ժամանց|The town has little entertainment for kids.|B1
+agreement|соглашение, согласие|համաձայնագիր, համաձայնություն|We signed an agreement.|B1
+format|формат|ձևաչափ|Save the file in PDF format.|B2
+least|наименьший, меньше всего|ամենաքիչ|That's the least I can do.|A2
+society|общество|հասարակություն|Society is changing fast.|B1
+log|бревно, журнал (записей), записывать|գերան, մատյան, գրանցել|Put another log on the fire.|B2
+safety|безопасность|անվտանգություն|Safety comes first.|B1
+sure|уверенный, конечно|վստահ, իհարկե|Are you sure?|A1
+trade|торговля, торговать|առևտուր, առևտուր անել|Trade between the two countries grew.|B1
+edition|издание, выпуск|հրատարակություն|This is the first edition of the book.|B2
+marketing|маркетинг|մարքեթինգ|She works in marketing.|B1
+tell|рассказывать, говорить, велеть|պատմել, ասել|Tell me about your trip.|A1
+further|дальше, дальнейший|ավելի հեռու, հետագա|Do you need further help?|B1
+update|обновлять, обновление|թարմացնել, թարմացում|I need to update my phone.|B1
+association|ассоциация, объединение, связь|ասոցիացիա, միություն, կապ|He joined a students' association.|B1
+able|способный (be able to - мочь)|ունակ, ի վիճակի|Will you be able to come?|A2
+fun|веселье, весёлый|զվարճանք, զվարճալի|The trip was a lot of fun.|A1
+already|уже|արդեն|I've already eaten.|A2
+green|зелёный|կանաչ|The grass is green.|A1
+close|закрывать, близкий|փակել, մոտ|Close the door, please.|A1
+drive|водить, ехать (на машине)|վարել (մեքենա)|Can you drive?|A1
+specific|конкретный, определённый|կոնկրետ, որոշակի|Can you be more specific?|B1
+several|несколько|մի քանի|I've been there several times.|A2
+gold|золото, золотой|ոսկի, ոսկե|She wears a gold ring.|A2
+collection|коллекция, сбор|հավաքածու, հավաքում|He has a big stamp collection.|B1
+short|короткий, невысокий|կարճ, ցածրահասակ|She has short hair.|A1
+lot|много (a lot), участок|շատ (a lot), հողամաս|I have a lot of work.|A1
+ask|спрашивать, просить|հարցնել, խնդրել|Can I ask you something?|A1
+display|показывать, дисплей, выставка|ցուցադրել, էկրան, ցուցադրություն|The shop displays new dresses in the window.|B1
+limit|предел, ограничивать|սահման, սահմանափակել|There is a speed limit here.|B1
+solution|решение, раствор|լուծում|We need to find a solution.|A2
+mean|значить, иметь в виду, злой|նշանակել, նկատի ունենալ, չար|What do you mean?|A1
+director|директор, режиссёр|տնօրեն, ռեժիսոր|The film director won an award.|A2
+daily|ежедневный|ամենօրյա, օրական|I read the daily news.|A2
+beach|пляж|լողափ|Let's go to the beach.|A1
+past|прошлое, мимо|անցյալ, կողքով|Don't think about the past.|A2
+natural|естественный, природный|բնական|She has natural talent.|A2
+whether|ли (whether or not)|արդյոք|I don't know whether he'll come.|B1
+due|ожидаемый (к сроку), из-за (due to)|սպասվող (ըստ ժամկետի), պատճառով (due to)|The baby is due in May.|B1
+electronics|электроника|էլեկտրոնիկա|This shop sells electronics.|B2
+five|пять|հինգ|We have five minutes left.|A1
+period|период, срок, точка (знак)|ժամանակահատված, շրջան, վերջակետ|We lived there for a short period.|B1
+database|база данных|տվյալների բազա|All names are stored in a database.|B2
+official|официальный, должностное лицо|պաշտոնական, պաշտոնյա|English is the official language here.|B1
+land|земля, суша, приземляться|հող, ցամաք, վայրէջք կատարել|The plane landed safely.|A2
+average|средний, среднее|միջին|The average age is thirty.|A2
+technical|технический|տեխնիկական|We had a technical problem.|B1
+region|регион, область|տարածաշրջան, մարզ|This region is famous for wine.|B1
+island|остров|կղզի|They live on a small island.|A2
+record|запись, рекорд, записывать|գրառում, ռեկորդ, ձայնագրել|She broke the world record.|A2
+direct|прямой, направлять|ուղիղ, ուղղորդել|Is there a direct flight?|B1
+conference|конференция|համաժողով, կոնֆերանս|She spoke at a conference.|B1
+district|район, округ|թաղամաս, շրջան|We live in a quiet district.|B2
+calendar|календарь|օրացույց|Mark the date on the calendar.|A2
+style|стиль|ոճ|I love your style.|A2
+front|перед, передний|առջև, առջևի|Meet me in front of the cinema.|A1
+statement|заявление, утверждение, выписка|հայտարարություն, պնդում, քաղվածք|The police took his statement.|B1
+ever|когда-либо|երբևէ|Have you ever been to Italy?|A2
+mile|миля|մղոն|We walked five miles.|A2
+sound|звук, звучать|ձայն, հնչել|That sounds great!|A2
+present|подарок, настоящее, представлять|նվեր, ներկա, ներկայացնել|She presented her project to the class.|A2
+either|любой (из двух), тоже (не)|ցանկացածը (երկուսից), նույնպես (ժխտականում)|You can sit on either side.|B1
+ago|назад (тому назад)|առաջ (ժամանակով)|I met him two years ago.|A1
+document|документ|փաստաթուղթ|Please sign this document.|A2
+word|слово|բառ|I don't know this word.|A1
+material|материал, ткань|նյութ, կտոր|This dress is made of soft material.|B1
+bill|счёт, законопроект|հաշիվ, օրինագիծ|Can we have the bill, please?|A2
+talk|говорить, разговор|խոսել, զրույց|Can we talk later?|A1
+federal|федеральный|դաշնային|The federal government passed a new law.|B2
+rule|правило, управлять|կանոն, կառավարել|Follow the rules of the game.|A2
+final|финал, последний, окончательный|եզրափակիչ, վերջին, վերջնական|This is my final answer.|A2
+adult|взрослый|չափահաս, մեծահասակ|Tickets cost ten dollars for adults.|A2
+kid|ребёнок|երեխա|How many kids do you have?|A1
+finance|финансы, финансировать|ֆինանսներ, ֆինանսավորել|He works in finance.|B2
+true|правдивый, верный|ճիշտ, իրական|Is it true?|A1
+minute|минута|րոպե|Wait a minute.|A1
+else|ещё, другой|ուրիշ, էլի|Do you need anything else?|A2
+mark|отметка, оценка, отмечать|նշան, գնահատական, նշել|I got a good mark in math.|B1
+third|третий|երրորդ|This is my third visit.|A1
+rock|камень, скала, рок|քար, ժայռ, ռոք|He sat on a big rock.|A2
+bad|плохой|վատ|The weather is bad today.|A1
+individual|индивидуальный, личность|անհատական, անհատ|Each individual is different.|B1
+tip|совет, чаевые, кончик|խորհուրդ, թեյավճար, ծայր|We left a tip for the waiter.|B1
+plus|плюс|գումարած, պլյուս|Two plus two is four.|A2
+cover|покрывать, обложка|ծածկել, շապիկ|Don't judge a book by its cover.|A2
+usually|обычно|սովորաբար|I usually get up at seven.|A1
+edit|редактировать|խմբագրել|Can you edit my essay?|B1
+video|видео|տեսանյութ|Watch this funny video.|A1
+percent|процент|տոկոս|Ten percent of students failed.|A2
+fast|быстрый, быстро|արագ|He runs very fast.|A1
+function|функция, функционировать|ֆունկցիա, գործառույթ|What is the function of this button?|B2
+fact|факт|փաստ|Is that a fact?|A2
+unit|единица, блок, раздел|միավոր, բլոկ, բաժին|Open your books to Unit 5.|A2
+global|глобальный, мировой|համաշխարհային|Global warming is a big problem.|B1
+meet|встречать(ся), знакомиться|հանդիպել, ծանոթանալ|Nice to meet you!|A1
+far|далеко, далёкий|հեռու|Is it far from here?|A1
+economic|экономический|տնտեսական|The country has economic problems.|B2
+player|игрок|խաղացող|He is the best player on the team.|A1
+lyrics|слова песни|երգի բառեր|I love the lyrics of this song.|B2
+subscribe|подписываться|բաժանորդագրվել|Subscribe to our channel for new videos.|B2
+submit|подавать (заявку), сдавать|ներկայացնել, հանձնել|Submit your homework by Friday.|B2
+amount|количество, сумма|քանակ, գումար|Drink a large amount of water.|B1
+watch|смотреть, часы (наручные)|դիտել, ժամացույց|I watch TV in the evening.|A1
+feel|чувствовать|զգալ|How do you feel today?|A1
+though|хотя, однако|թեև, չնայած|It was cold, though sunny.|B1
+bank|банк, берег (реки)|բանկ, ափ|I need to go to the bank.|A1
+risk|риск, рисковать|ռիսկ, վտանգ, ռիսկի դիմել|Don't take any risks.|B1
+thank|благодарить|շնորհակալություն հայտնել|Thank you for your help.|A1
+everything|всё|ամեն ինչ|Everything is ready.|A1
+deal|сделка, иметь дело (с)|գործարք, գործ ունենալ|We made a deal.|B1
+production|производство, постановка|արտադրություն, բեմադրություն|Car production fell last year.|B1
+commercial|коммерческий, рекламный ролик|առևտրային, գովազդ|This is a commercial building.|B1
+weight|вес|քաշ|I want to lose weight.|A2
+town|город (небольшой)|քաղաք, ավան|I grew up in a small town.|A1
+heart|сердце|սիրտ|My heart is beating fast.|A1
+advertise|рекламировать|գովազդել|They advertise on TV.|B1
+receive|получать|ստանալ|Did you receive my letter?|A2
+treatment|лечение, обращение|բուժում, վերաբերմունք|He needs medical treatment.|B1
+newsletter|информационный бюллетень, рассылка|տեղեկագիր|Sign up for our newsletter.|B2
+magazine|журнал|ամսագիր|I bought a fashion magazine.|A1
+error|ошибка|սխալ|There's an error in this sentence.|A2
+camera|камера, фотоаппарат|տեսախցիկ, ֆոտոխցիկ|I forgot my camera at home.|A1
+construction|строительство|շինարարություն|The road is under construction.|B1
+toy|игрушка|խաղալիք|The child has many toys.|A1
+clear|ясный, чистый, убирать|պարզ, մաքուր, մաքրել|The sky is clear today.|A2
+golf|гольф|գոլֆ|He plays golf on Sundays.|A2
+domain|область, сфера, домен|ոլորտ, տիրույթ, դոմեն|This is outside my domain.|C1
+method|метод, способ|մեթոդ, եղանակ|This is a new teaching method.|B1
+chapter|глава|գլուխ|Read chapter three tonight.|A2
+protection|защита|պաշտպանություն|Wear sunscreen for protection.|B1
+loan|заём, кредит|վարկ, փոխառություն|He took out a bank loan.|B1
+beauty|красота|գեղեցկություն|The beauty of the mountains amazed us.|B1
+manager|менеджер, руководитель|մենեջեր, ղեկավար|I want to speak to the manager.|A2
+position|положение, должность|դիրք, պաշտոն|She applied for a new position.|B1
+sort|сорт, вид, сортировать|տեսակ, դասավորել|What sort of food do you like?|A2
+half|половина|կես|Cut the apple in half.|A1
+step|шаг, ступенька|քայլ, աստիճան|Take one step forward.|A2
+engineering|инженерия, техника|ճարտարագիտություն|He studies engineering.|B2
+simple|простой|պարզ, հասարակ|The rules are very simple.|A1
+quick|быстрый|արագ|Can I ask a quick question?|A1
+none|ни один, никто|ոչ մեկը|None of my friends came.|A2
+wireless|беспроводной|անլար|Do you have wireless internet?|B2
+license|лицензия, права (водительские)|լիցենզիա, վարորդական իրավունք|You need a license to drive.|B1
+friday|пятница|ուրբաթ|See you on Friday.|A1
+lake|озеро|լիճ|We swam in the lake.|A1
+whole|весь, целый|ամբողջ|I ate the whole cake.|A2
+annual|ежегодный, годовой|տարեկան|The annual meeting is in May.|B2
+publish|публиковать, издавать|հրատարակել|Her first book was published last year.|B1
+basic|основной, базовый|հիմնական, տարրական|I know basic Spanish.|B1
+corporate|корпоративный|կորպորատիվ|She works in the corporate world.|B2
+church|церковь|եկեղեցի|There is an old church in the village.|A2
+purchase|покупка, покупать|գնում, ձեռք բերել|Keep your receipt after purchase.|B2
+active|активный|ակտիվ, գործուն|My grandmother is still very active.|A2
+response|ответ, реакция|պատասխան, արձագանք|We got a quick response.|B1
+practice|практика, тренироваться|պրակտիկա, վարժվել|Practice makes perfect.|A2
+hardware|оборудование, аппаратное обеспечение|սարքավորում, ապարատային ապահովում|The computer hardware is old.|B2
+figure|цифра, фигура, деятель|թիվ, կազմվածք, գործիչ|Look at the sales figures.|B1
+fire|огонь, пожар, увольнять|կրակ, հրդեհ, աշխատանքից ազատել|The fire spread quickly.|A2
+chat|болтать, беседа|զրուցել, զրույց|We chatted for hours.|A2
+along|вдоль|երկայնքով|We walked along the river.|A2
+among|среди, между|մեջ, շրջանում|She is popular among students.|B1
+death|смерть|մահ|His death was a shock.|A2
+speed|скорость|արագություն|Reduce your speed in town.|B1
+loss|потеря, убыток|կորուստ, վնաս|The company had a big loss this year.|B1
+face|лицо, сталкиваться|դեմք, բախվել|Wash your face.|A1
+brand|бренд, марка|ապրանքանիշ|What brand is your phone?|B1
+discount|скидка|զեղչ|Students get a ten percent discount.|B1
+effect|эффект, влияние|ազդեցություն, արդյունք|The medicine had no effect.|B1
+oil|масло, нефть|յուղ, նավթ|Fry the onions in oil.|A2
+bit|кусочек, немного (a bit)|կտոր, մի քիչ|I'm a bit tired.|A2
+yellow|жёлтый|դեղին|Bananas are yellow.|A1
+political|политический|քաղաքական|They talked about political problems.|B1
+kingdom|королевство|թագավորություն|The king ruled a large kingdom.|B2
+near|рядом, около|մոտ|Is there a bank near here?|A1
+environmental|экологический|բնապահպանական, շրջակա միջավայրի|Plastic causes serious environmental problems.|B2
+stuff|вещи, штуки|իրեր, բաներ|Put your stuff in the car.|A2
+storage|хранение, склад|պահեստավորում, պահեստ|We need more storage space.|B2
+shoe|туфля, ботинок|կոշիկ|These shoes are too small.|A1
+entry|вход, запись, участие|մուտք, գրառում, մասնակցություն|No entry after ten o'clock.|B1
+stay|оставаться, останавливаться (жить)|մնալ, իջևանել|Stay here, I'll be back soon.|A1
+nature|природа, характер|բնություն, բնավորություն|I love being close to nature.|A2
+summary|краткое изложение, итог|ամփոփում|Write a short summary of the text.|B1
+turn|поворачивать, очередь|շրջվել, թեքվել, հերթ|It's your turn.|A1
+growth|рост|աճ|The economy shows strong growth.|B1
+agency|агентство|գործակալություն|I booked the trip through a travel agency.|B1
+king|король|թագավոր|The king lived in a castle.|A2
+monday|понедельник|երկուշաբթի|I start work on Monday.|A1
+copy|копия, копировать|պատճեն, պատճենել|Can I have a copy of the letter?|A2
+drug|лекарство, наркотик|դեղ, թմրանյութ|This drug helps with pain.|B1
+western|западный|արևմտյան|He likes Western films.|B1
+income|доход|եկամուտ|What is your monthly income?|B1
+force|сила, заставлять|ուժ, ստիպել|They forced him to leave.|B1
+cash|наличные|կանխիկ (գումար)|Do you pay by cash or card?|A2
+employment|занятость, работа|զբաղվածություն, աշխատանք|He is looking for employment.|B2
+overall|общий, в целом|ընդհանուր, ընդհանուր առմամբ|Overall, it was a good day.|B2
+bay|залив, бухта|ծովածոց|The boat sailed into the bay.|B2
+river|река|գետ|The river flows into the sea.|A1
+commission|комиссия, комиссионные|հանձնաժողով, միջնորդավճար|The bank charges a small commission.|B2
+package|посылка, пакет (услуг)|ծանրոց, փաթեթ|A package arrived for you.|A2

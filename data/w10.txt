@@ -1,0 +1,495 @@
+look after|присматривать, заботиться|խնամել, հետևել|Can you look after my cat this weekend?|A2
+look for|искать|փնտրել|I am looking for my keys.|A1
+look up|искать (в словаре, интернете)|որոնել (բառարանում, համացանցում)|Look up the word in a dictionary.|A2
+look out|осторожно, берегись|զգույշ եղիր|Look out, there is a car coming!|A2
+look into|изучить, разобраться|ուսումնասիրել, պարզել|We will look into the problem tomorrow.|B1
+look up to|уважать, равняться на|հարգել, օրինակ վերցնել|She has always looked up to her father.|B2
+look down on|смотреть свысока|վերևից նայել, արհամարհել|He looks down on people without degrees.|B2
+look through|просмотреть|թերթել, աչքի անցկացնել|Please look through these documents before the meeting.|B1
+look back|вспоминать, оглядываться назад|հետ նայել, հիշել|When I look back, I feel proud.|B1
+get over|оправиться, пережить|հաղթահարել, ապաքինվել|It took her months to get over the flu.|B1
+get up|вставать (с постели)|արթնանալ, վեր կենալ|I get up at seven every day.|A1
+get on|садиться (в транспорт); ладить|նստել (տրանսպորտ); լեզու գտնել|We got on the bus at the station.|A2
+get off|выходить (из транспорта)|իջնել (տրանսպորտից)|Get off at the next stop.|A2
+get in|садиться (в машину); входить|նստել (մեքենա); ներս մտնել|Get in the car, we are late.|A2
+get out|выходить, выбираться|դուրս գալ|Get out of the room, please.|A2
+get back|вернуться; вернуть|վերադառնալ; հետ ստանալ|When did you get back from Paris?|A2
+get by|сводить концы с концами, справляться|յոլա գնալ|We get by on a small salary.|B2
+get through|пройти, справиться; дозвониться|հաղթահարել; զանգով կապվել|I could not get through to the office.|B1
+get rid of|избавиться от|ազատվել|I need to get rid of these old clothes.|B1
+get away|сбежать, уехать отдохнуть|փախչել; հանգստանալ գնալ|We want to get away for the weekend.|B1
+get together|собраться, встретиться|հավաքվել, հանդիպել|Let's get together for dinner on Friday.|A2
+get ahead|продвинуться, преуспеть|առաջ գնալ, հաջողության հասնել|You need to work hard to get ahead.|B2
+get across|донести (мысль)|հասկացնել, փոխանցել (միտքը)|He could not get his idea across.|B2
+get down to|приступить к|ձեռնամուխ լինել, գործի անցնել|Let's get down to business.|B2
+get used to|привыкнуть к|սովորել, ընտելանալ|I got used to the cold weather.|B1
+set up|организовать, установить, создать|հիմնել, կազմակերպել, կարգավորել|They set up a new company last year.|B1
+set off|отправиться в путь|ճանապարհ ընկնել|We set off early in the morning.|B1
+set out|отправиться; изложить|ճանապարհ ընկնել; շարադրել|The report sets out our main goals.|B2
+set aside|отложить (деньги, время)|մի կողմ դնել, խնայել|I set aside some money every month.|B2
+break down|сломаться; не выдержать (эмоционально)|փչանալ; հուզվել, չդիմանալ|Our car broke down on the highway.|B1
+break up|расстаться; разбить|բաժանվել; կոտրել|They broke up after five years together.|B1
+break into|вломиться|ներխուժել, կոտրելով մտնել|Someone broke into our house last night.|B1
+break out|начаться (война, пожар); вырваться|բռնկվել, սկսվել; փախչել|A fire broke out in the kitchen.|B2
+find out|узнать, выяснить|պարզել, իմանալ|I need to find out what happened.|A2
+take off|взлетать; снимать (одежду)|թռիչք կատարել; հանել (հագուստը)|The plane took off on time.|A2
+take up|начать заниматься; занимать (место)|սկսել զբաղվել; տեղ զբաղեցնել|She took up yoga last year.|B1
+take over|взять на себя, перенять|ստանձնել, իր ձեռքը վերցնել|A new manager will take over next month.|B2
+take after|быть похожим (на родственника)|նմանվել (ազգականին)|He takes after his grandfather.|B1
+take back|вернуть; забрать слова назад|հետ վերադարձնել; հետ վերցնել խոսքը|I took the shoes back to the shop.|B1
+take out|вынести; вытащить; пригласить|դուրս հանել; դուրս տանել|Please take out the rubbish.|A2
+take apart|разобрать (на части)|քանդել, մասերի բաժանել|He took the old radio apart.|B2
+take in|понять, усвоить; обмануть|ըմբռնել, յուրացնել; խաբել|It was too much information to take in.|B2
+bring up|воспитывать; поднимать (тему)|դաստիարակել; հարց բարձրացնել|She brought up three children alone.|B1
+bring back|вернуть; напомнить|վերադարձնել; հիշեցնել|This song brings back good memories.|B1
+bring about|вызвать, привести к|առաջացնել, հանգեցնել|The new law brought about big changes.|C1
+bring in|ввести; приносить (доход)|ներմուծել; եկամուտ բերել|The company brought in new rules.|B2
+work out|тренироваться; решить; получиться|մարզվել; լուծել; ստացվել|I work out at the gym three times a week.|B1
+go on|продолжать; происходить|շարունակել; կատարվել|What is going on here?|A2
+go out|выходить (гулять); гаснуть|դուրս գալ (զբոսնել); հանգչել|Let's go out tonight.|A2
+go back|вернуться|վերադառնալ|I want to go back home.|A2
+go away|уходить, уезжать|հեռանալ, գնալ|Go away, I am busy!|A2
+go over|просмотреть, проверить|վերանայել, ստուգել|Let's go over the plan once more.|B1
+go through|пережить; просмотреть|անցնել (դժվարությունների միջով); ուսումնասիրել|She went through a difficult time.|B1
+go down|снижаться, падать|իջնել, նվազել|Prices went down last month.|A2
+go up|расти, подниматься|բարձրանալ, աճել|The price of petrol went up again.|A2
+go off|звонить (будильник); взорваться; испортиться|զնգալ (զարթուցիչ); պայթել; փչանալ|My alarm went off at six.|B1
+go ahead|давай, начинай; состояться|առաջ գնա, սկսիր; կայանալ|Can I ask a question? Go ahead.|B1
+go with|подходить, сочетаться|սազել, համապատասխանել|This tie goes with your shirt.|B1
+go without|обходиться без|յոլա գնալ առանց|I cannot go without coffee in the morning.|B2
+put up with|терпеть, мириться с|համբերել, հանդուրժել|I cannot put up with this noise.|B2
+put on|надевать; набирать (вес)|հագնել; ավելացնել (քաշ)|Put on your coat, it is cold.|A2
+put away|убирать (на место)|տեղը դնել, հավաքել|Put away your toys, please.|A2
+put out|тушить|հանգցնել|Firefighters put out the fire quickly.|B1
+put down|положить; записать; унижать|վայր դնել; գրի առնել; նվաստացնել|Put down your phone and listen.|B1
+put forward|выдвигать (идею)|առաջ քաշել (գաղափար)|She put forward a new proposal.|B2
+put together|собрать, составить|հավաքել, կազմել|We put together a team for the project.|B1
+put back|положить обратно; перенести|տեղը դնել; հետաձգել|Put the book back on the shelf.|A2
+turn on|включать|միացնել|Turn on the light, please.|A1
+turn off|выключать|անջատել|Turn off your phone in the cinema.|A1
+turn up|появиться, прийти; сделать громче|հայտնվել, գալ; ձայնը բարձրացնել|He turned up late to the meeting.|B1
+turn into|превращаться в|վերածվել|The caterpillar turned into a butterfly.|B1
+turn around|повернуться; изменить к лучшему|շրջվել; իրավիճակը շտկել|Turn around and look at me.|B1
+turn out|оказаться|պարզվել|It turned out that he was right.|B1
+turn back|повернуть назад|հետ դառնալ|The road was closed, so we turned back.|B1
+come back|вернуться|վերադառնալ|Come back soon!|A1
+come in|входить|ներս գալ|Come in and sit down.|A1
+come on|давай!; ну же!|արի՛, դե լավ|Come on, we will be late!|A2
+come across|случайно найти, наткнуться|պատահաբար հանդիպել, գտնել|I came across an old photo of you.|B2
+come up|возникнуть (о вопросе)|առաջանալ, ծագել|Something came up, so I cannot come.|B1
+come over|зайти в гости|այցելել, հյուր գալ|Come over to my place tonight.|B1
+come along|пойти вместе; продвигаться|միասին գալ; առաջ գնալ|Do you want to come along?|B1
+come down with|заболеть (чем-то)|հիվանդանալ|I think I am coming down with a cold.|B2
+come from|быть родом из|լինել ինչ-որ տեղից, ծագել|Where do you come from?|A1
+fill in|заполнить (форму); заменить|լրացնել; փոխարինել|Please fill in this form.|A2
+fill out|заполнить (анкету)|լրացնել (հայտը)|You need to fill out an application.|B1
+fill up|заполнить до краёв; заправить|լցնել; լիցքավորել (բենզին)|Fill up the tank, please.|B1
+pick up|поднять; забрать; выучить|վերցնել; տանել (մեկին); սովորել|I will pick you up at eight.|A2
+pick out|выбрать|ընտրել|She picked out a nice dress.|B1
+give back|вернуть, отдать|հետ տալ, վերադարձնել|Give me back my pen.|A2
+give in|сдаться, уступить|զիջել, հանձնվել|He finally gave in and said yes.|B2
+give away|отдать даром; выдать (секрет)|նվիրել, անվճար տալ; մատնել (գաղտնիքը)|She gave away all her old books.|B1
+give out|раздавать; иссякнуть|բաժանել; սպառվել|The teacher gave out the tests.|B1
+hold on|подождать; держаться|սպասել; ամուր բռնել|Hold on, I will be right back.|A2
+hold up|задерживать; поддерживать|ուշացնել; պահել|Sorry I am late, I was held up in traffic.|B2
+hold back|сдерживать (ся)|զսպել, հետ պահել|She held back her tears.|B2
+keep on|продолжать (делать)|շարունակել|He kept on talking during the film.|B1
+keep up with|не отставать от|հետ չմնալ|It is hard to keep up with new technology.|B2
+keep away|держаться подальше|հեռու մնալ|Keep away from the edge.|B1
+keep out|не входить, не впускать|ներս չմտնել, հեռու պահել|The sign says keep out.|B1
+run into|случайно встретить; столкнуться|պատահաբար հանդիպել; բախվել|I ran into my old teacher yesterday.|B1
+run away|убегать|փախչել|The dog ran away from home.|A2
+run over|задавить, переехать|վրաերթի ենթարկել|The cat was run over by a car.|B2
+show up|прийти, появиться|ներկայանալ, հայտնվել|Only five people showed up to the party.|B1
+show off|хвастаться, выпендриваться|պարծենալ, ցուցադրվել|He likes to show off his new car.|B1
+show around|показать (место), провести экскурсию|շրջել ցույց տալով|Let me show you around the office.|B1
+sit down|садиться|նստել|Please sit down.|A1
+stand up|вставать|ոտքի կանգնել|Everyone stood up when she came in.|A1
+stand for|означать; терпеть|նշանակել; հանդուրժել|What does BBC stand for?|B1
+stand out|выделяться|աչքի ընկնել|Her red dress stood out in the crowd.|B2
+stand by|поддерживать; быть наготове|աջակցել; պատրաստ լինել|I will stand by you no matter what.|B2
+calm down|успокоиться|հանգստանալ|Calm down, everything will be fine.|A2
+cheer up|подбодрить, развеселиться|ուրախացնել, տրամադրությունը բարձրացնել|Cheer up, it is not the end of the world!|B1
+check in|зарегистрироваться (в отеле, аэропорту)|գրանցվել (հյուրանոցում, օդանավակայանում)|We checked in at the hotel at noon.|A2
+check out|выписаться (из отеля); проверить|դուրս գրվել (հյուրանոցից); ստուգել|Check out this new song!|A2
+clean up|убирать, наводить порядок|մաքրել, կարգի բերել|Let's clean up the kitchen.|A2
+dress up|наряжаться|շքեղ հագնվել, զարդարվել|We dressed up for the wedding.|A2
+eat out|есть вне дома (в ресторане)|դրսում ուտել (ռեստորանում)|We usually eat out on Saturdays.|A2
+grow up|расти, взрослеть|մեծանալ|I grew up in a small village.|A2
+hang out|проводить время, тусоваться|ժամանակ անցկացնել|We hang out at the park after school.|A2
+hang up|повесить трубку; повесить|լսափողը դնել; կախել|She hung up without saying goodbye.|B1
+hurry up|поторопиться|շտապել|Hurry up, the train is leaving!|A2
+lie down|прилечь|պառկել|I need to lie down for a while.|A2
+log in|войти (в систему)|մուտք գործել (համակարգ)|Log in with your email and password.|A2
+log out|выйти (из системы)|դուրս գալ (համակարգից)|Do not forget to log out.|A2
+sign up|записаться, зарегистрироваться|գրանցվել|I signed up for an English course.|A2
+wake up|просыпаться, будить|արթնանալ, արթնացնել|I woke up at six this morning.|A1
+wash up|мыть посуду|ամանները լվանալ|I will wash up after dinner.|A2
+write down|записать|գրի առնել|Write down my phone number.|A2
+cut down on|сократить (потребление)|կրճատել, պակասեցնել|I am trying to cut down on sugar.|B2
+cut off|отрезать; прервать, отключить|կտրել; անջատել|Our electricity was cut off.|B1
+cut out|вырезать; исключить|կտրել հանել; հրաժարվել|She cut out bread from her diet.|B1
+drop off|подвезти, высадить; задремать|իջեցնել, թողնել (մեկին); նիրհել|Can you drop me off at the station?|B1
+drop out|бросить (учёбу), выбыть|թողնել (ուսումը), դուրս մնալ|He dropped out of university.|B2
+fall apart|развалиться|քանդվել, փլուզվել|My old shoes are falling apart.|B2
+fall behind|отставать|հետ մնալ|I fell behind with my work.|B2
+fall down|упасть|ընկնել|The child fell down and cried.|A2
+fall for|влюбиться; попасться на (обман)|սիրահարվել; խաբվել|She fell for him at first sight.|B2
+fall out|поссориться; выпасть|վիճել; թափվել|They fell out over money.|B2
+deal with|иметь дело с, справляться|գործ ունենալ, լուծել|I will deal with this problem tomorrow.|B1
+count on|рассчитывать на|հույս դնել|You can always count on me.|B1
+rely on|полагаться на|ապավինել, վստահել|We rely on you for help.|B1
+end up|оказаться, в итоге (сделать)|վերջում հայտնվել, ի վերջո|We ended up staying at home.|B1
+catch up|догнать, наверстать|հասնել, լրացնել բաց թողածը|Let's catch up over coffee.|B1
+call back|перезвонить|հետ զանգել|I will call you back in five minutes.|A2
+call off|отменить|չեղարկել|They called off the meeting.|B1
+carry out|выполнять, проводить|իրականացնել, կատարել|The scientists carried out an experiment.|B2
+do without|обходиться без|յոլա գնալ առանց|I can do without sugar in my tea.|B2
+do up|застегнуть; отремонтировать|կոճկել; վերանորոգել|Do up your jacket, it is windy.|B2
+make up|выдумать; помириться; составлять|հորինել; հաշտվել; կազմել|They argued but made up quickly.|B1
+make out|разобрать, различить|տարբերել, հասկանալ|I could not make out what he said.|B2
+make up for|компенсировать|փոխհատուցել|I will make up for lost time.|B2
+pay back|вернуть долг|պարտքը վերադարձնել|I will pay you back next week.|B1
+pass away|скончаться|մահանալ, վախճանվել|Her grandfather passed away last year.|B1
+pass out|потерять сознание|ուշագնաց լինել|He passed out from the heat.|B2
+pull over|остановиться у обочины|մայթեզրին կանգնել|The police told him to pull over.|B2
+pull out|выехать; выйти (из сделки)|դուրս գալ; հրաժարվել|The company pulled out of the deal.|B2
+put up|поселить; повесить; поднять|տեղավորել; կախել; բարձրացնել|They put up a poster on the wall.|B1
+reach out|связаться; протянуть руку|կապ հաստատել; ձեռք մեկնել|Feel free to reach out if you need help.|B2
+run out|закончиться|վերջանալ, սպառվել|The milk has run out.|B1
+see off|провожать|ճանապարհել|We saw him off at the airport.|B1
+settle down|остепениться; успокоиться|տեղավորվել, ընտանիք կազմել; հանգստանալ|He wants to settle down and have kids.|B2
+slow down|замедлиться|դանդաղեցնել|Slow down, you are driving too fast.|A2
+sort out|уладить, разобраться|կարգավորել, լուծել|We need to sort out this mess.|B1
+speak up|говорить громче; высказаться|ավելի բարձր խոսել; արտահայտվել|Please speak up, I cannot hear you.|B1
+throw away|выбросить|դեն նետել|Do not throw away that box.|A2
+try on|примерить|փորձել (հագուստը)|Can I try on these jeans?|A2
+try out|опробовать|փորձարկել|Let's try out the new app.|B1
+use up|израсходовать|ծախսել, սպառել|We used up all the paper.|B1
+warm up|разогреться; разминаться|տաքանալ; մարզանքից առաջ տաքացնել|Warm up before you run.|B1
+wear out|изнашиваться; изматывать|մաշվել; հոգնեցնել|The kids wore me out today.|B2
+work on|работать над|աշխատել ինչ-որ բանի վրա|I am working on a new project.|A2
+blow up|взорвать(ся); надуть|պայթեցնել; փչել|The children blew up the balloons.|B1
+back up|поддержать; сделать резервную копию|աջակցել; պահուստային պատճեն անել|Always back up your files.|B1
+fit in|вписаться, прижиться|համապատասխանել, ընդունված լինել|He tried hard to fit in at school.|B2
+hand in|сдать (работу)|հանձնել (աշխատանքը)|Hand in your homework on Monday.|A2
+hand out|раздавать|բաժանել|She handed out the tickets.|B1
+let down|подвести, разочаровать|հիասթափեցնել, դավաճանել վստահությանը|I will not let you down.|B1
+let in|впустить|ներս թողնել|Let the dog in, it is raining.|A2
+mix up|перепутать|շփոթել|I always mix up their names.|B1
+move in|въехать (в жильё)|տեղափոխվել (նոր բնակարան)|We moved in last month.|A2
+move on|двигаться дальше|առաջ գնալ, անցնել|It is time to move on.|B1
+move out|съехать|դուրս գալ (բնակարանից)|She moved out of her parents' house.|B1
+plug in|подключить к розетке|միացնել վարդակին|Plug in the charger, please.|A2
+queue up|встать в очередь|հերթ կանգնել|People queued up for tickets.|B1
+shut down|закрыть; выключить (компьютер)|փակել; անջատել (համակարգիչը)|Shut down your computer before you leave.|B1
+shut up|замолчать, заткнуться|լռել, ձայնդ կտրիր|Shut up and listen!|B1
+switch on|включить|միացնել|Switch on the TV, please.|A2
+switch off|выключить|անջատել|Switch off the lights when you leave.|A2
+think over|обдумать|մտածել, խորհել|Let me think it over.|B1
+throw up|рвать (тошнить)|փսխել|The baby threw up after eating.|B1
+tidy up|прибраться|կարգի բերել, հավաքել|Tidy up your room, please.|A2
+top up|пополнить (баланс)|լիցքավորել (հաշիվը)|I need to top up my phone.|B1
+walk out|уйти (в знак протеста)|դուրս գալ (ի նշան բողոքի)|He walked out of the meeting.|B2
+watch out|остерегаться|զգույշ լինել|Watch out for cars!|A2
+break the ice|растопить лёд, начать общение|սառույցը կոտրել|He told a joke to break the ice.|B2
+on the same page|на одной волне, единодушны|նույն կարծիքին լինել, համաձայն|Let's make sure we are on the same page.|B2
+a piece of cake|проще простого|շատ հեշտ բան, ջրի պես|The exam was a piece of cake.|B1
+in the long run|в долгосрочной перспективе|երկարաժամկետ հեռանկարում|Exercise will save you money in the long run.|B2
+by the way|кстати|ի դեպ|By the way, I saw your brother yesterday.|A2
+as soon as possible|как можно скорее|որքան հնարավոր է շուտ|Please reply as soon as possible.|A2
+at the end of the day|в конце концов, в итоге|վերջին հաշվով|At the end of the day, it is your decision.|B2
+hit the road|отправиться в путь|ճանապարհ ընկնել|It is late, we should hit the road.|B2
+call it a day|закончить на сегодня|այսօրվա համար վերջացնել|We are all tired, let's call it a day.|B2
+under the weather|неважно себя чувствовать|վատ զգալ, տկար լինել|I am feeling a bit under the weather.|B2
+once in a blue moon|очень редко|շատ հազվադեպ|I eat fast food once in a blue moon.|B2
+cost an arm and a leg|стоить целое состояние|շատ թանկ արժենալ|This phone cost an arm and a leg.|B2
+hit the nail on the head|попасть в точку|ճիշտ նշանակետին խփել|You hit the nail on the head.|C1
+let the cat out of the bag|проболтаться, выдать секрет|գաղտնիքը բացել, բերանից թռցնել|He let the cat out of the bag about the party.|C1
+pull someone's leg|разыгрывать, подшучивать|կատակել, ձեռ առնել|Relax, I am just pulling your leg.|B2
+get the hang of|освоиться, наловчиться|սովորել, ձեռք բերել հմտությունը|You will get the hang of it soon.|B2
+keep an eye on|присматривать за|աչքի տակ պահել, հետևել|Can you keep an eye on my bag?|B1
+make up your mind|принять решение|որոշում կայացնել|Make up your mind, we have to go.|B1
+change your mind|передумать|միտքը փոխել|I have changed my mind about the trip.|A2
+take it easy|не напрягайся, расслабься|հանգիստ եղիր, մի լարվիր|Take it easy, everything is fine.|B1
+no big deal|ничего страшного|ոչինչ, մեծ բան չէ|I forgot your book? No big deal.|B1
+better late than never|лучше поздно, чем никогда|ավելի լավ է ուշ, քան երբեք|You finally came! Better late than never.|B1
+easier said than done|легче сказать, чем сделать|ասելը հեշտ է, անելը՝ դժվար|Quitting smoking is easier said than done.|B2
+the last straw|последняя капля|վերջին կաթիլը|His rude comment was the last straw.|B2
+in a nutshell|в двух словах|համառոտ, երկու խոսքով|In a nutshell, we need more money.|B2
+on the other hand|с другой стороны|մյուս կողմից|On the other hand, it is very expensive.|B1
+in other words|другими словами|այլ կերպ ասած|In other words, you are fired.|B1
+as far as I know|насколько я знаю|որքան ես գիտեմ|As far as I know, she is still in London.|B1
+to be honest|честно говоря|անկեղծ ասած|To be honest, I did not like the film.|A2
+after all|в конце концов, всё-таки|ի վերջո, այնուամենայնիվ|He is a child, after all.|B1
+at least|по крайней мере|գոնե, առնվազն|At least nobody was hurt.|A2
+at first sight|с первого взгляда|առաջին հայացքից|It was love at first sight.|B1
+from time to time|время от времени|ժամանակ առ ժամանակ|I visit my aunt from time to time.|B1
+sooner or later|рано или поздно|վաղ թե ուշ|Sooner or later, you will understand.|B1
+more or less|более или менее|քիչ թե շատ|The work is more or less finished.|B1
+so far|пока что, до сих пор|առայժմ, մինչ այժմ|So far everything is going well.|A2
+for good|навсегда|ընդմիշտ|He left the country for good.|B2
+in charge of|ответственный за|պատասխանատու|Who is in charge of this project?|B1
+out of order|не работает, неисправен|չի աշխատում, անսարք|The lift is out of order.|B1
+on time|вовремя|ժամանակին|The train arrived on time.|A2
+in time|вовремя, заблаговременно|ժամանակին, չուշանալով|We got there just in time.|B1
+on purpose|нарочно|դիտմամբ|He broke the glass on purpose.|B1
+by accident|случайно|պատահաբար|I deleted the file by accident.|B1
+by heart|наизусть|անգիր|She knows the poem by heart.|B1
+in a hurry|в спешке|շտապելով|Sorry, I am in a hurry.|A2
+on the way|по пути, в пути|ճանապարհին|I am on the way home.|A2
+out of the blue|как гром среди ясного неба, внезапно|հանկարծակի, անսպասելի|He called me out of the blue.|B2
+up to you|решать тебе|քեզնից է կախված|Pizza or pasta? It is up to you.|A2
+it depends|зависит от обстоятельств|կախված է|Will I come? It depends.|A2
+never mind|ничего, не важно|ոչինչ, կարևոր չէ|Never mind, I will do it myself.|A2
+no way|ни за что; не может быть|ոչ մի դեպքում; չի կարող պատահել|No way, I am not doing that!|A2
+you are welcome|пожалуйста (в ответ на спасибо)|խնդրեմ|Thanks for your help. You are welcome.|A1
+take care|береги себя|քեզ պահիր|Bye, take care!|A2
+good luck|удачи|հաջողություն|Good luck with your exam!|A1
+long time no see|сто лет не виделись|վաղուց չէինք տեսնվել|Hi Anna, long time no see!|A2
+get to the point|перейти к делу|անցնել բուն խնդրին|Please get to the point.|B2
+think outside the box|мыслить нестандартно|ոչ ստանդարտ մտածել|We need to think outside the box.|B2
+back to square one|вернуться к началу|վերադառնալ սկզբնակետին|The plan failed, so we are back to square one.|B2
+get the ball rolling|запустить процесс|գործը սկսել|Let's get the ball rolling on this project.|C1
+touch base|связаться, свериться|կապ հաստատել, ճշտել|Let's touch base next week.|C1
+up to speed|в курсе дела|տեղեկացված, իրազեկ|Can you bring me up to speed?|C1
+behind the scenes|за кулисами|կուլիսների հետևում|A lot of work happens behind the scenes.|B2
+learn the ropes|освоить азы|գործի նրբություններին ծանոթանալ|It takes time to learn the ropes.|C1
+cut to the chase|ближе к делу|անցնել բուն գործին|Let's cut to the chase.|C1
+burn the midnight oil|работать допоздна|մինչև ուշ գիշեր աշխատել|I burned the midnight oil before the exam.|C1
+a blessing in disguise|не было бы счастья, да несчастье помогло|չարիքը բարիք դարձավ|Losing that job was a blessing in disguise.|C1
+beat around the bush|ходить вокруг да около|շրջանցել բուն հարցը|Stop beating around the bush.|C1
+bite off more than you can chew|взять на себя слишком много|ուժերից վեր գործ վերցնել|Do not bite off more than you can chew.|C1
+spill the beans|проболтаться|գաղտնիքը բացել|Come on, spill the beans!|C1
+the ball is in your court|теперь твой ход|հիմա քո հերթն է|I have made my offer, the ball is in your court.|C1
+on thin ice|в опасном положении|վտանգավոր վիճակում|You are on thin ice with the boss.|C1
+in hot water|в беде, в неприятностях|փորձանքի մեջ|He is in hot water for being late again.|C1
+over the moon|на седьмом небе|յոթերորդ երկնքում|She was over the moon about the news.|B2
+see eye to eye|сходиться во взглядах|նույն կարծիքին լինել|We do not always see eye to eye.|C1
+a drop in the ocean|капля в море|կաթիլ ծովում|This money is a drop in the ocean.|C1
+every cloud has a silver lining|нет худа без добра|չկա չարիք առանց բարիքի|Do not worry, every cloud has a silver lining.|C1
+when pigs fly|когда рак на горе свистнет|երբ ուղտի պոչը գետնին հասնի|He will clean his room when pigs fly.|C1
+kill two birds with one stone|убить двух зайцев|մի քարով երկու թռչուն խփել|I can kill two birds with one stone.|B2
+actions speak louder than words|дела говорят громче слов|գործերն ավելի բարձր են խոսում, քան խոսքերը|Do not promise, actions speak louder than words.|B2
+practice makes perfect|повторение мать учения|կրկնությունը ուսման մայրն է|Keep trying, practice makes perfect.|B1
+time flies|время летит|ժամանակը թռչում է|Time flies when you are having fun.|B1
+it is not my cup of tea|это не моё, не по душе|իմ սրտով չէ|Opera is not my cup of tea.|B2
+feel free|не стесняйтесь|ազատ զգացեք, մի քաշվեք|Feel free to ask any questions.|B1
+keep in touch|оставаться на связи|կապի մեջ մնալ|Let's keep in touch after the course.|A2
+take part in|принимать участие в|մասնակցել|I took part in a marathon.|A2
+pay attention|обращать внимание|ուշադրություն դարձնել|Pay attention to the teacher.|A2
+make a mistake|ошибиться|սխալվել, սխալ թույլ տալ|Everyone makes mistakes.|A2
+make friends|подружиться, заводить друзей|ընկերանալ|It is easy to make friends here.|A2
+do your best|постараться изо всех сил|ամեն ինչ անել, ջանք չխնայել|Just do your best.|A2
+in the middle of nowhere|у чёрта на куличках|աշխարհի ծայրին|They live in the middle of nowhere.|B2
+on the go|в движении, на бегу|շարժման մեջ, վազքի մեջ|I eat breakfast on the go.|B2
+lose track of time|потерять счёт времени|ժամանակի զգացողությունը կորցնել|I lost track of time while reading.|B2
+run late|опаздывать|ուշանալ|Sorry, I am running late.|B1
+on the safe side|на всякий случай|ամեն դեպքում, ապահովության համար|Take an umbrella to be on the safe side.|B2
+word of mouth|из уст в уста, сарафанное радио|բերնից բերան|The restaurant became popular by word of mouth.|B2
+give someone a hand|помочь кому-то|օգնել մեկին|Can you give me a hand with this box?|B1
+the sooner the better|чем скорее, тем лучше|որքան շուտ, այնքան լավ|Send the report, the sooner the better.|B1
+up and running|запущен, работает|գործարկված, աշխատող|The new website is up and running.|B2
+as a matter of fact|на самом деле, вообще-то|փաստորեն, իրականում|As a matter of fact, I agree with you.|B2
+first of all|прежде всего|առաջին հերթին|First of all, thank you for coming.|A2
+in advance|заранее|նախապես|Book your tickets in advance.|B1
+for instance|например|օրինակ|Some fruits, for instance apples, are cheap.|B1
+in fact|на самом деле|իրականում, փաստորեն|In fact, I have never been there.|B1
+on average|в среднем|միջինում|On average, we sleep seven hours.|B1
+at all costs|любой ценой|ամեն գնով|We must win at all costs.|B2
+apricot|абрикос|ծիրան|Armenian apricots are the best in the world.|A2
+peach|персик|դեղձ|This peach is very sweet and juicy.|A2
+plum|слива|սալոր|We picked plums in the garden.|A2
+grape|виноград|խաղող|She ate a bunch of grapes.|A1
+pear|груша|տանձ|I would like a green pear.|A1
+watermelon|арбуз|ձմերուկ|We ate watermelon on a hot day.|A1
+melon|дыня|սեխ|This melon smells really sweet.|A2
+strawberry|клубника|ելակ|I love strawberry ice cream.|A1
+raspberry|малина|ազնվամորի|Grandma makes raspberry jam every summer.|A2
+pomegranate|гранат (фрукт)|նուռ|The pomegranate is a symbol of Armenia.|B1
+fig|инжир|թուզ|Dried figs are a healthy snack.|B1
+almond|миндаль|նուշ|She added almonds to the cake.|B1
+peanut|арахис|գետնանուշ|He is allergic to peanuts.|A2
+hazelnut|фундук, лесной орех|պնդուկ|This chocolate has hazelnuts in it.|B1
+cucumber|огурец|վարունգ|I made a salad with tomatoes and cucumbers.|A1
+carrot|морковь|գազար|Rabbits love carrots.|A1
+cabbage|капуста|կաղամբ|My mother cooked cabbage soup.|A2
+eggplant|баклажан|սմբուկ|We grilled eggplant for dinner.|A2
+pumpkin|тыква|դդում|We made pumpkin soup in autumn.|A2
+lettuce|салат-латук|հազար|Wash the lettuce before you eat it.|A2
+spinach|шпинат|սպանախ|Spinach is full of iron.|A2
+mushroom|гриб|սունկ|I ordered a pizza with mushrooms.|A1
+yogurt|йогурт|յոգուրտ, մածուն|I have yogurt for breakfast.|A1
+porridge|каша|շիլա|Children eat porridge in the morning.|A2
+loaf|буханка|բոքոն, հացի կտոր|Buy a loaf of bread on your way home.|A2
+toast|тост, поджаренный хлеб; тост (за)|տապակած հաց; կենաց|Let's raise a toast to the bride and groom.|A2
+sausage|колбаса, сосиска|երշիկ, նրբերշիկ|He had sausages and eggs for breakfast.|A1
+shrimp|креветка|ծովախեցգետին, մանր ծովախեցգետին|We ordered fried shrimp.|A2
+tuna|тунец|թունա|I made a tuna sandwich.|A2
+noodles|лапша|լապշա, արիշտա|She cooked chicken soup with noodles.|A2
+cereal|хлопья (завтрак); злаки|փաթիլներ (նախաճաշի); հացահատիկ|The kids eat cereal with milk.|A2
+pancake|блин, оладья|նրբաբլիթ|We had pancakes with honey.|A2
+biscuit|печенье|թխվածքաբլիթ|Would you like a biscuit with your tea?|A2
+dough|тесто|խմոր|Knead the dough for ten minutes.|B1
+vinegar|уксус|քացախ|Add some vinegar to the salad.|B1
+ketchup|кетчуп|կետչուպ|He puts ketchup on everything.|A2
+mayonnaise|майонез|մայոնեզ|Do you want mayonnaise on your sandwich?|A2
+mustard|горчица|մանանեխ|Pass me the mustard, please.|A2
+cinnamon|корица|դարչին|Apple pie with cinnamon smells wonderful.|B1
+parsley|петрушка|մաղադանոս|Chop some parsley for the salad.|B1
+dill|укроп|սամիթ|Add fresh dill to the potatoes.|B1
+basil|базилик|ռեհան|Basil and tomatoes go well together.|B1
+lentil|чечевица|ոսպ|My grandmother makes great lentil soup.|B1
+oatmeal|овсянка|վարսակի շիլա|I eat oatmeal every morning.|A2
+lemonade|лимонад|լիմոնադ|We drank cold lemonade in the garden.|A2
+cocoa|какао|կակաո|A cup of hot cocoa warms you up.|A2
+ankle|лодыжка|կոճ|I twisted my ankle playing football.|B1
+elbow|локоть|արմունկ|Do not put your elbows on the table.|B1
+chin|подбородок|կզակ|He has a small scar on his chin.|B1
+cheek|щека|այտ|She kissed him on the cheek.|A2
+forehead|лоб|ճակատ|Your forehead is hot, you have a fever.|B1
+eyebrow|бровь|հոնք|He raised his eyebrows in surprise.|B1
+eyelash|ресница|թարթիչ|She has long dark eyelashes.|B1
+waist|талия|գոտկատեղ, մեջք|These trousers are too big at the waist.|B1
+thigh|бедро|ազդր|I hurt my thigh while running.|B1
+fingernail|ноготь (на руке)|եղունգ|She painted her fingernails red.|B1
+rib|ребро|կող|He broke a rib in the accident.|B1
+jaw|челюсть|ծնոտ|My jaw hurts when I chew.|B1
+gum|десна; жвачка|լինդ; ծամոն|Can I have a piece of gum?|A2
+t-shirt|футболка|շապիկ, մայկա|He was wearing a white t-shirt.|A1
+sweater|свитер|սվիտեր|Put on a warm sweater.|A1
+hoodie|худи, толстовка с капюшоном|կապյուշոնով բաճկոն, հուդի|He always wears a black hoodie.|A2
+scarf|шарф; платок|շարֆ; գլխաշոր|It is cold, take your scarf.|A1
+sneakers|кроссовки|սպորտային կոշիկներ, կրոսովկաներ|I bought new sneakers for running.|A2
+sandals|сандалии, босоножки|սանդալներ|In summer I wear sandals.|A2
+slippers|тапочки|հողաթափեր|Put on your slippers at home.|A2
+pyjamas|пижама|գիշերազգեստ, պիժամա|The kids are already in their pyjamas.|A2
+zipper|молния (застёжка)|շղթա (կայծակաճարմանդ)|The zipper on my jacket is broken.|B1
+umbrella|зонт|անձրևանոց|Take an umbrella, it might rain.|A1
+backpack|рюкзак|ուսապարկ|He put his laptop in his backpack.|A2
+suitcase|чемодан|ճամպրուկ|My suitcase is too heavy.|A2
+earrings|серьги|ականջօղեր|She wore beautiful silver earrings.|A2
+kettle|чайник (для кипячения)|թեյնիկ|Put the kettle on, let's have tea.|A2
+freezer|морозильник|սառցախցիկ|Put the ice cream in the freezer.|A2
+stove|плита|սալօջախ, գազօջախ|The soup is on the stove.|A2
+dishwasher|посудомоечная машина|ամանլվացքի մեքենա|Put the plates in the dishwasher.|A2
+blender|блендер|բլենդեր|I make smoothies in a blender.|B1
+toaster|тостер|տոստեր|The toaster is broken again.|A2
+frying pan|сковорода|թավա|Heat some oil in a frying pan.|A2
+spoon|ложка|գդալ|I need a spoon for my soup.|A1
+napkin|салфетка|անձեռոցիկ|Could I have a napkin, please?|A2
+tablecloth|скатерть|սփռոց|She put a clean tablecloth on the table.|B1
+towel|полотенце|սրբիչ|Do not forget your towel for the beach.|A1
+wardrobe|шкаф для одежды|զգեստապահարան|Hang your clothes in the wardrobe.|A2
+drawer|ящик (выдвижной)|դարակ (քաշովի)|The scissors are in the top drawer.|A2
+curtain|штора, занавеска|վարագույր|Close the curtains, please.|A2
+bathtub|ванна|լոգարանի տաշտ, վաննա|The bathtub is full of water.|A2
+shampoo|шампунь|շամպուն|I need to buy shampoo.|A2
+toothbrush|зубная щётка|ատամի խոզանակ|Do not forget your toothbrush.|A1
+toothpaste|зубная паста|ատամի մածուկ|We are out of toothpaste.|A1
+comb|расчёска|սանր|He keeps a comb in his pocket.|A2
+hairdryer|фен|վարսահարդարիչ, ֆեն|Can I borrow your hairdryer?|A2
+broom|метла, веник|ավել|Sweep the floor with the broom.|B1
+mop|швабра|հատակ լվալու ձող, շվաբրա|Use the mop to clean the floor.|B1
+bucket|ведро|դույլ|Fill the bucket with water.|A2
+screwdriver|отвёртка|պտուտակահան|I need a screwdriver to fix this.|B1
+scissors|ножницы|մկրատ|Can I borrow your scissors?|A2
+doorbell|дверной звонок|դռան զանգ|The doorbell rang at midnight.|A2
+hanger|вешалка (плечики)|կախիչ|Put your coat on a hanger.|B1
+cushion|диванная подушка|բարձիկ|She sat on a soft cushion.|B1
+armchair|кресло|բազկաթոռ|Grandpa is sleeping in his armchair.|A2
+stool|табурет|աթոռակ|He sat on a stool at the bar.|B1
+cupboard|шкаф (кухонный), буфет|պահարան|The cups are in the cupboard.|A2
+balcony|балкон|պատշգամբ|We drink coffee on the balcony.|A2
+attic|чердак|ձեղնահարկ|Old boxes are stored in the attic.|B1
+squirrel|белка|սկյուռ|A squirrel ran up the tree.|A2
+hedgehog|ёж|ոզնի|We saw a hedgehog in the garden.|B1
+owl|сова|բու|Owls hunt at night.|A2
+pigeon|голубь|աղավնի|There are many pigeons in the square.|A2
+sparrow|воробей|ճնճղուկ|A sparrow landed on the window.|B1
+crow|ворона|ագռավ|A crow was sitting on the fence.|B1
+parrot|попугай|թութակ|Our parrot can say hello.|A2
+goose|гусь|սագ|The goose chased the children.|A2
+hen|курица (несушка)|հավ|The hen laid three eggs.|A2
+rooster|петух|աքաղաղ|The rooster wakes us up every morning.|A2
+donkey|осёл|էշ|The donkey was carrying heavy bags.|A2
+giraffe|жираф|ընձուղտ|A giraffe has a very long neck.|A1
+zebra|зебра|զեբր|Zebras have black and white stripes.|A1
+lizard|ящерица|մողես|A lizard was sitting on a warm rock.|B1
+wasp|оса|իշամեղու, կրետ|I was stung by a wasp.|B1
+mosquito|комар|մոծակ|The mosquitoes kept me awake all night.|A2
+snail|улитка|խխունջ|The snail moved very slowly.|A2
+dolphin|дельфин|դելֆին|We saw dolphins near the boat.|A2
+octopus|осьминог|ութոտնուկ|An octopus has eight arms.|B1
+crab|краб|ծովախեցգետին, կրաբ|A small crab walked along the beach.|A2
+kitten|котёнок|կատվի ձագ, փիսիկ|The kitten is playing with a ball.|A2
+foggy|туманный|մառախլապատ|It was a cold and foggy morning.|A2
+windy|ветреный|քամոտ|It is too windy to ride a bike.|A1
+rainy|дождливый|անձրևոտ|I stay home on rainy days.|A1
+snowy|снежный|ձյունոտ|We love snowy winter days.|A2
+stormy|штормовой, грозовой|փոթորկոտ|The sea was stormy last night.|B1
+humid|влажный|խոնավ|Summer here is hot and humid.|B1
+chilly|прохладный, зябкий|զով, ցրտոտ|It is a bit chilly this evening.|B1
+freezing|очень холодный, ледяной|սառնաշունչ, շատ ցուրտ|It is freezing outside!|A2
+drizzle|морось, моросить|մաղող անձրև, մաղել|It is just a light drizzle.|B2
+hail|град|կարկուտ|The hail damaged our car.|B1
+breeze|бриз, лёгкий ветерок|զեփյուռ, թեթև քամի|A cool breeze came from the sea.|B1
+puddle|лужа|ջրափոս|The kids love jumping in puddles.|B1
+heatwave|сильная жара|շոգի ալիք|There is a heatwave in Europe this week.|B2
+jealous|ревнивый, завистливый|խանդոտ, նախանձ|He gets jealous when she talks to others.|B1
+stubborn|упрямый|համառ|My brother is very stubborn.|B1
+shy|застенчивый|ամաչկոտ|She is too shy to sing in public.|A2
+greedy|жадный|ագահ|Do not be greedy, share your sweets.|B1
+rude|грубый|կոպիտ|It is rude to interrupt people.|A2
+selfish|эгоистичный|եսասեր|He is too selfish to help anyone.|B1
+moody|капризный, с переменчивым настроением|տրամադրությունը հաճախ փոխող, քմահաճ|Teenagers can be moody.|B2
+grumpy|ворчливый, сварливый|դժգոհ, մռայլ|He is always grumpy in the morning.|B1
+cheerful|жизнерадостный, весёлый|կենսուրախ, զվարթ|She is a cheerful person.|B1
+clumsy|неуклюжий|անշնորհք, անճարպիկ|I am so clumsy, I broke another cup.|B1
+bossy|любящий командовать|հրամայող, իշխող|My older sister is very bossy.|B1
+anxious|тревожный, обеспокоенный|անհանգիստ, մտահոգ|I feel anxious before exams.|B1
+ashamed|пристыженный, стыдно|ամաչած|I am ashamed of what I said.|B1
+annoyed|раздражённый|նյարդայնացած, զայրացած|She was annoyed by the noise.|B1
+furious|разъярённый|կատաղած|Dad was furious when he saw the car.|B1
+thrilled|в восторге|հիացած, ոգևորված|I am thrilled to meet you.|B1
+relieved|испытывающий облегчение|թեթևացած|I was relieved to hear the news.|B1
+homesick|тоскующий по дому|հայրենիքի կարոտով, տան կարոտով|I felt homesick in my first month abroad.|B1
+punctual|пунктуальный|ճշտապահ|She is always punctual for meetings.|B1
+impatient|нетерпеливый|անհամբեր|Do not be so impatient.|B1
+sensible|разумный, благоразумный|խելամիտ, ողջամիտ|That is a sensible decision.|B2
+talkative|разговорчивый|շատախոս|He is very talkative today.|B1
+modest|скромный|համեստ|She is very modest about her success.|B1
+arrogant|высокомерный|ամբարտավան, գոռոզ|He is clever but arrogant.|B2
+naive|наивный|միամիտ|It was naive of me to trust him.|B2
+witty|остроумный|սրամիտ|He gave a witty speech.|B2
+loyal|верный, преданный|հավատարիմ, նվիրված|Dogs are very loyal animals.|B1
+caring|заботливый|հոգատար|She is a kind and caring mother.|B1
+stingy|скупой|ժլատ|He is too stingy to buy a gift.|B2
+cunning|хитрый|խորամանկ|The fox is a cunning animal.|B2
+messy|неопрятный, грязный (о беспорядке)|խառնաշփոթ, անկարգ|Your room is so messy!|A2
+tidy|аккуратный, опрятный|կոկիկ, կարգին|Keep your desk tidy.|A2
+hardworking|трудолюбивый|աշխատասեր|She is a hardworking student.|A2
+easygoing|покладистый, лёгкий в общении|հանգիստ բնավորությամբ, դյուրահաղորդ|My boss is very easygoing.|B1
+outgoing|общительный|շփվող, բաց|She is outgoing and makes friends easily.|B1
+stapler|степлер|կարիչ|Can I borrow your stapler?|B1
+spreadsheet|электронная таблица|էլեկտրոնային աղյուսակ|I put all the data in a spreadsheet.|B1
+inbox|входящие (почта)|մուտքային նամակներ|My inbox is full of emails.|B1
+username|имя пользователя, логин|օգտանուն|Enter your username and password.|A2
+coworker|коллега|գործընկեր|My coworker helped me with the report.|B1
+intern|стажёр|պրակտիկանտ, ինտերն|We have two new interns this summer.|B1
+payroll|расчёт зарплаты, платёжная ведомость|աշխատավարձի ցուցակ|She works in the payroll department.|C1
+overtime|сверхурочная работа|արտաժամյա աշխատանք|I worked overtime last week.|B1
+commute|ездить на работу; дорога на работу|ճանապարհ աշխատանքի; աշխատանքի գնալ-գալ|My commute takes an hour.|B1
+resign|уволиться (по собственному желанию)|հրաժարական տալ|He resigned from his job last week.|B2
+whiteboard|белая доска (маркерная)|սպիտակ գրատախտակ|The manager wrote the plan on the whiteboard.|B1
+paperwork|бумажная работа, документы|թղթաբանություն|I have a lot of paperwork to do.|B1
+boarding pass|посадочный талон|նստեցման կտրոն|Please show your boarding pass.|A2
+layover|пересадка (с ожиданием)|միջանկյալ կանգառ (թռիչքի)|We had a long layover in Moscow.|B2
+souvenir|сувенир|հուշանվեր|I bought a souvenir for my mum.|A2
+sightseeing|осмотр достопримечательностей|տեսարժան վայրերի դիտում|We went sightseeing in Rome.|A2
+itinerary|маршрут, план поездки|երթուղի, ճանապարհորդության ծրագիր|Here is the itinerary for our trip.|B2
+jet lag|джетлаг, смена часовых поясов|ժամային գոտիների փոփոխության հոգնածություն|I had terrible jet lag after the flight.|B1
+aisle|проход (между рядами)|միջանցք (շարքերի միջև)|Would you like a window or an aisle seat?|B1
+seatbelt|ремень безопасности|ամրագոտի|Fasten your seatbelt, please.|A2
+subway|метро|մետրո|We took the subway to the museum.|A2
+tram|трамвай|տրամվայ|The tram stops near my house.|A2
